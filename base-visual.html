@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Base visual · Ébano Essentials</title>
+    <link rel="stylesheet" href="base.css">
+    <link rel="stylesheet" href="previa.css">
+  </head>
+  <body>
+    <main>
+      <div class="base-preview">
+        <div class="intro container">
+          <h1>Base visual</h1>
+          <p>Ébano Essentials · Luz de vela</p>
+        </div>
+
+        <section class="type-panel surface-dark" aria-labelledby="tipografia">
+          <div class="container type-layout">
+            <h2 id="tipografia" class="section-label">Tipografia</h2>
+            <div class="type-specimen">
+              <p class="specimen-title">Um tempo para voltar a si</p>
+              <p class="specimen-copy">Cosméticos naturais e rituais de autocuidado.</p>
+            </div>
+            <div class="type-details">
+              <p><strong>Cormorant Garamond</strong><small>Títulos · seminegrito</small></p>
+              <p><strong>Source Sans 3</strong><small>Textos e controles · regular e seminegrito</small></p>
+            </div>
+          </div>
+        </section>
+
+        <section class="container sample-section" aria-labelledby="paleta">
+          <h2 id="paleta">Paleta</h2>
+          <ul class="palette">
+            <li style="--swatch: var(--cafe); --ink: var(--marfim)"><strong>Café</strong><span>#241B17</span></li>
+            <li style="--swatch: var(--madeira); --ink: var(--marfim)"><strong>Madeira</strong><span>#352820</span></li>
+            <li style="--swatch: var(--papel)"><strong>Papel quente</strong><span>#E6D9C6</span></li>
+            <li style="--swatch: var(--marfim)"><strong>Marfim</strong><span>#F3E8D8</span></li>
+            <li style="--swatch: var(--oliva); --ink: var(--marfim)"><strong>Oliva</strong><span>#616648</span></li>
+            <li style="--swatch: var(--ambar)"><strong>Âmbar</strong><span>#C5975D</span></li>
+          </ul>
+        </section>
+
+        <div class="container sample-section sample-grid">
+          <section aria-labelledby="componentes">
+            <h2 id="componentes">Componentes</h2>
+            <div class="actions" role="group" aria-label="Ações de exemplo">
+              <a class="button" href="#amostra-kit">Conheça o ritual</a>
+              <a class="button button-secondary" href="#espacamento">Ver espaçamento</a>
+            </div>
+            <article class="product-card" id="amostra-kit" tabindex="-1">
+              <div class="product-card__body">
+                <h3>Kit de Afrodite</h3>
+                <p class="product-card__note">Preço a confirmar</p>
+                <button class="button" type="button" disabled>Comprar na loja Ébano</button>
+              </div>
+            </article>
+          </section>
+
+          <section id="espacamento" aria-labelledby="titulo-espacamento" tabindex="-1">
+            <h2 id="titulo-espacamento">Espaçamento</h2>
+            <dl class="space-scale">
+              <div><dt>Detalhes</dt><dd><span aria-hidden="true" style="--step: var(--espaco-2)"></span>4–12 px</dd></div>
+              <div><dt>Elementos de um bloco</dt><dd><span aria-hidden="true" style="--step: var(--espaco-5)"></span>16–32 px</dd></div>
+              <div><dt>Entre seções</dt><dd><span aria-hidden="true" style="--step: var(--espaco-8)"></span>48–96 px</dd></div>
+            </dl>
+            <a class="text-link" href="#tipografia">Voltar à tipografia</a>
+          </section>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

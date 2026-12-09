@@ -1,0 +1,78 @@
+.kit-details, .kit-media, .kit-tail { padding-block: clamp(var(--espaco-7), 5vw, var(--espaco-9)); }
+.kit-details { background: var(--papel); }
+
+.kit-details-grid, .kit-relatos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(var(--espaco-5), 6vw, var(--espaco-9));
+}
+
+.kit-details h2 + p, .kit-complements h2 + p { margin-top: var(--espaco-3); }
+.kit-inventory {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 var(--espaco-5);
+  margin: var(--espaco-5) 0 0;
+  padding: 0;
+  list-style: none;
+}
+.kit-inventory li { padding-block: var(--espaco-3); border-top: 1px solid var(--linha); font-weight: 600; }
+
+.kit-guidance { display: grid; align-content: start; gap: var(--espaco-6); }
+.kit-guidance section + section { padding-top: var(--espaco-5); border-top: 1px solid var(--linha); }
+.kit-guidance h2 { font-size: clamp(1.875rem, 2.5vw, 2.75rem); }
+
+.kit-media-grid, .kit-complements-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--espaco-5);
+  margin-top: var(--espaco-5);
+}
+
+.kit-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center 35%;
+  border-radius: var(--raio);
+  background: var(--madeira);
+}
+.kit-media h3 { margin-top: var(--espaco-4); }
+.kit-media h3 + p { margin-top: var(--espaco-2); }
+
+.kit-relatos dl { margin: 0; }
+.kit-relatos dl div { padding-block: var(--espaco-3); border-top: 1px solid var(--linha); }
+.kit-relatos dt { font-weight: 600; }
+.kit-relatos dd { margin: var(--espaco-1) 0 0; color: var(--texto-secundario); }
+
+.kit-complements {
+  margin-top: var(--espaco-7);
+  padding-top: var(--espaco-7);
+  border-top: 1px solid var(--linha);
+}
+.kit-complements-grid { max-inline-size: 45rem; }
+.kit-complements img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: var(--papel);
+}
+.kit-complements .text-link { justify-self: start; display: inline-flex; align-items: center; min-height: 2.75rem; }
+
+@media (max-width: 48rem) {
+  .kit-details-grid, .kit-relatos, .kit-media-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 30rem) {
+  .kit-complements-grid { gap: var(--espaco-3); }
+  .kit-complements .product-card__body { padding: var(--espaco-3); }
+  .kit-complements h3 { font-size: 1.5rem; }
+}
+
+@media (max-width: 23rem) {
+  .kit-complements-grid { grid-template-columns: minmax(0, 1fr); }
+}

@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ébano Essentials · Prévia</title>
+    <link rel="stylesheet" href="base.css">
+    <link rel="stylesheet" href="navegacao.css">
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="rodape.css">
+    <script src="navegacao.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header class="site-header surface-dark">
+      <div class="container header-layout">
+        <a class="brand" href="#inicio" aria-label="Ébano Essentials — início">
+          <span class="brand-name">Ébano</span>
+          <span class="brand-detail">Essentials</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" hidden>
+          <span class="menu-icon" aria-hidden="true"></span>
+          <span class="menu-caption">Menu</span>
+        </button>
+        <nav class="site-nav" aria-label="Menu principal" id="menu-principal">
+          <ul>
+            <li><a href="#inicio" aria-current="page">Início</a></li>
+            <li><a href="#produtos">Produtos</a></li>
+            <li><a href="rituais/afrodite.html">Kit de Afrodite</a></li>
+            <li><a href="sobre.html">Sobre a Ébano</a></li>
+            <li><a href="#meus-pedidos">Meus pedidos</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo" tabindex="-1">
+      <section class="container nav-preview" id="meus-pedidos" tabindex="-1">
+        <h1>Meus pedidos</h1>
+        <p>Os pedidos serão acompanhados na Nuvemshop. Link da loja a confirmar.</p>
+      </section>
+
+      <div class="home" id="inicio" tabindex="-1">
+        <section class="home-hero surface-dark" aria-labelledby="titulo-home">
+          <div class="home-hero__content">
+            <h1 id="titulo-home">Um tempo para voltar a&nbsp;si</h1>
+            <p>Cosméticos naturais e rituais de autocuidado.</p>
+            <a class="button" href="rituais/afrodite.html">Conheça o ritual</a>
+          </div>
+          <figure class="home-hero__photo">
+            <img src="imagens/abertura-provisoria-1536.jpg"
+              srcset="imagens/abertura-provisoria-768.jpg 768w, imagens/abertura-provisoria-1536.jpg 1536w"
+              sizes="(max-width: 48rem) 100vw, 56vw"
+              width="1536" height="1024" fetchpriority="high"
+              alt="Frasco âmbar e vela acesa sobre linho em uma mesa de madeira.">
+            <figcaption>Imagem ilustrativa da prévia</figcaption>
+          </figure>
+        </section>
+
+        <section class="catalogue" id="produtos" aria-labelledby="titulo-vitrine" tabindex="-1">
+          <div class="container">
+            <h2 id="titulo-vitrine">Produtos</h2>
+            <p class="catalogue-note">Imagens ilustrativas. Nomes dos produtos individuais e preços a confirmar.</p>
+            <div class="catalogue-grid">
+              <article class="product-card catalogue-kit" aria-labelledby="nome-kit">
+                <img src="imagens/kit-afrodite-provisorio.jpg" alt="Caixa de apresentação aberta com frasco âmbar, vela e pedra rosada."
+                  width="1100" height="733" loading="lazy" decoding="async">
+                <div class="product-card__body">
+                  <h3 id="nome-kit">Kit de Afrodite</h3>
+                  <p class="product-card__note">Preço a confirmar</p>
+                  <a class="text-link" href="rituais/afrodite.html" aria-label="Ver detalhes do Kit de Afrodite">Ver detalhes</a>
+                </div>
+              </article>
+              <article class="product-card" aria-labelledby="nome-produto-1">
+                <img src="imagens/produto-1-provisorio.jpg" alt="Frasco âmbar com tampa escura sobre linho claro."
+                  width="640" height="640" loading="lazy" decoding="async">
+                <div class="product-card__body">
+                  <h3 id="nome-produto-1">Produto individual 1</h3>
+                  <p class="product-card__note">Preço a confirmar</p>
+                  <a class="text-link" href="produtos/produto-1.html" aria-label="Ver detalhes do produto individual 1">Ver detalhes</a>
+                </div>
+              </article>
+              <article class="product-card" aria-labelledby="nome-produto-2">
+                <img src="imagens/produto-2-provisorio.jpg" alt="Pote redondo de cerâmica clara sobre linho."
+                  width="640" height="640" loading="lazy" decoding="async">
+                <div class="product-card__body">
+                  <h3 id="nome-produto-2">Produto individual 2</h3>
+                  <p class="product-card__note">Preço a confirmar</p>
+                  <a class="text-link" href="produtos/produto-2.html" aria-label="Ver detalhes do produto individual 2">Ver detalhes</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="home-story" aria-labelledby="titulo-historia">
+          <div class="container home-story-grid">
+            <h2 id="titulo-historia">Sobre a Ébano</h2>
+            <div>
+              <p>A Ébano nasceu com uma proposta de cosméticos naturais e passou a criar rituais de autocuidado.</p>
+              <a class="text-link" href="sobre.html">Conheça a história da Ébano</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="newsletter surface-dark" id="novidades" aria-labelledby="titulo-novidades" tabindex="-1">
+          <div class="container newsletter-grid">
+            <div>
+              <h2 id="titulo-novidades">Novidades da Ébano</h2>
+              <p>Receba notícias sobre novos produtos e rituais de autocuidado.</p>
+            </div>
+            <div class="newsletter-fields">
+              <label for="email-novidades">E-mail</label>
+              <div class="newsletter-controls">
+                <input id="email-novidades" type="email" placeholder="nome@exemplo.com" aria-describedby="status-novidades" disabled>
+                <button class="button" type="button" disabled>Inscrever-se</button>
+              </div>
+              <p id="status-novidades">Cadastro indisponível nesta prévia.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer class="site-footer surface-dark">
+      <div class="container footer-layout">
+        <a class="brand" href="index.html" aria-label="Ébano Essentials — início">
+          <span class="brand-name">Ébano</span>
+          <span class="brand-detail">Essentials</span>
+        </a>
+        <nav aria-label="Links do rodapé">
+          <ul class="footer-nav">
+            <li><a href="index.html#produtos">Produtos</a></li>
+            <li><a href="rituais/afrodite.html">Kit de Afrodite</a></li>
+            <li><a href="sobre.html">Sobre a Ébano</a></li>
+            <li><a href="index.html#novidades">Novidades</a></li>
+            <li><a href="index.html#meus-pedidos">Meus pedidos</a></li>
+          </ul>
+        </nav>
+        <div class="footer-social">
+          <strong>Instagram</strong>
+          <p>Perfil oficial a confirmar.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
