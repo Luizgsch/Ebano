@@ -24,24 +24,32 @@
 }
 
 .brand {
-  display: grid;
-  justify-items: center;
+  display: inline-flex;
+  align-items: center;
   flex: none;
+  min-block-size: 2.75rem;
   padding-block: var(--espaco-2);
-  color: inherit;
-  text-decoration: none;
 }
 
-.brand-name {
-  font: 600 2.25rem/0.9 var(--fonte-titulo);
-  letter-spacing: -0.025em;
+.brand img {
+  display: block;
+  inline-size: clamp(8.25rem, 18vw, 11.5rem);
+  max-inline-size: 100%;
+  block-size: auto;
 }
 
-.brand-detail {
-  margin-top: var(--espaco-1);
-  font-size: 0.75rem;
-  line-height: 1.1;
-  letter-spacing: 0.12em;
+.page-return {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--espaco-2) var(--espaco-5);
+  margin-bottom: var(--espaco-5);
+}
+
+.page-return .text-link {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
 }
 
 .site-nav ul {
@@ -120,6 +128,7 @@ main:focus, .home:focus, .nav-preview:focus { outline: none; }
   }
 
   .menu-toggle:not([hidden]) { display: inline-flex; }
+  .header-layout .brand { max-inline-size: 60%; }
 
   .site-nav {
     flex: 1 0 100%;

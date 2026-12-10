@@ -4,8 +4,10 @@
   display: grid;
   grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
   align-items: center;
-  gap: clamp(var(--espaco-5), 5vw, var(--espaco-8));
+  gap: var(--espaco-5) clamp(var(--espaco-5), 5vw, var(--espaco-8));
 }
+
+.about-opening .page-return { grid-column: 1 / -1; margin-bottom: 0; }
 
 .about-opening h1 { font-size: clamp(3.25rem, 4.8vw, 5.5rem); text-wrap: wrap; }
 .about-opening h1 + p { margin-top: var(--espaco-5); font-size: 1.25rem; }

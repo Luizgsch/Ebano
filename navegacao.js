@@ -3,7 +3,7 @@ const menuButton = header.querySelector('.menu-toggle');
 const menuCaption = menuButton.querySelector('.menu-caption');
 const navigation = header.querySelector('.site-nav');
 const navLinks = [...navigation.querySelectorAll('a')];
-const defaultNavLink = navigation.querySelector('[aria-current]') ?? navLinks[0];
+const defaultNavLink = navigation.querySelector('[aria-current]');
 const mobile = window.matchMedia('(max-width: 48rem)');
 const main = document.querySelector('main');
 
@@ -25,7 +25,7 @@ function updateMenuMode() {
   setMenuOpen(mobile.matches && focusInMenu);
 
   if (!mobile.matches && focusOnButton) {
-    navigation.querySelector('[aria-current]').focus();
+    (navigation.querySelector('[aria-current]') ?? navLinks[0]).focus();
   }
 }
 
@@ -35,7 +35,7 @@ function updateCurrentLink() {
   const current = samePageLinks.find((link) => link.hash === hash)
     ?? samePageLinks.find((link) => !link.hash)
     ?? defaultNavLink;
-  const currentState = current.hash === '#produtos' ? 'location' : 'page';
+  const currentState = current?.hash === '#produtos' ? 'location' : 'page';
 
   for (const link of navLinks) {
     if (link === current) link.setAttribute('aria-current', currentState);

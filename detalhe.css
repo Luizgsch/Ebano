@@ -3,14 +3,6 @@
   border-bottom: 1px solid var(--ambar);
 }
 
-.detail-back {
-  display: inline-flex;
-  align-items: center;
-  min-height: 2.75rem;
-  color: var(--texto-secundario);
-  margin-bottom: var(--espaco-5);
-}
-
 .detail-opening-grid {
   display: grid;
   grid-template-columns: minmax(0, 6fr) minmax(0, 4fr);

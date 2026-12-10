@@ -4,13 +4,41 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Base visual · Ébano Essentials</title>
+    <link rel="icon" type="image/svg+xml" href="identidade/ebano-fruto-laranja.svg">
     <link rel="stylesheet" href="base.css">
+    <link rel="stylesheet" href="navegacao.css">
     <link rel="stylesheet" href="previa.css">
+    <script src="navegacao.js" defer></script>
   </head>
   <body>
-    <main>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header class="site-header surface-dark">
+      <div class="container header-layout">
+        <a class="brand" href="index.html" aria-label="Ébano Essentials — página inicial">
+          <img src="identidade/ebano-horizontal-branca.svg" width="8419" height="1913" alt="">
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" hidden>
+          <span class="menu-icon" aria-hidden="true"></span>
+          <span class="menu-caption">Menu</span>
+        </button>
+        <nav class="site-nav" aria-label="Menu principal" id="menu-principal">
+          <ul>
+            <li><a href="index.html#inicio">Início</a></li>
+            <li><a href="index.html#produtos">Produtos</a></li>
+            <li><a href="rituais/afrodite.html">Kit de Afrodite</a></li>
+            <li><a href="sobre.html">Sobre a Ébano</a></li>
+            <li><a href="index.html#meus-pedidos">Meus pedidos</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo" tabindex="-1">
       <div class="base-preview">
         <div class="intro container">
+          <div class="page-return">
+            <a class="button button-secondary" href="index.html">Voltar à página inicial</a>
+          </div>
           <h1>Base visual</h1>
           <p>Ébano Essentials · Luz de vela</p>
         </div>
