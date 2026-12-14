@@ -1,43 +1,63 @@
 .detail-opening {
-  padding-block: var(--espaco-5) clamp(var(--espaco-7), 6vw, var(--espaco-9));
+  --largura-maxima: 88rem;
+  padding-block: var(--espaco-5) var(--espaco-7);
   border-bottom: 1px solid var(--ambar);
 }
 
 .detail-opening-grid {
   display: grid;
-  grid-template-columns: minmax(0, 6fr) minmax(0, 4fr);
-  grid-template-areas: 'photo summary';
-  align-items: center;
-  gap: clamp(var(--espaco-5), 5vw, var(--espaco-8));
+  grid-template-columns: minmax(0, min(57%, 44.375rem)) minmax(0, 1fr);
+  grid-template-rows: auto auto auto 1fr;
+  grid-template-areas: 'photo title' 'photo purchase' 'photo description' 'photo .';
+  align-items: start;
+  gap: var(--espaco-4) clamp(var(--espaco-4), 4vw, var(--espaco-7));
 }
 
-.detail-summary { grid-area: summary; }
-.detail-summary h1 { font-size: clamp(3.25rem, 5vw, 5.75rem); }
-.detail-description { max-inline-size: 36ch; margin-top: var(--espaco-4); font-size: 1.125rem; }
+.product-opening .detail-opening-grid {
+  grid-template-columns: minmax(0, min(48%, 35rem)) minmax(0, 1fr);
+}
+
+.detail-title {
+  grid-area: title;
+  font-size: clamp(1.65rem, 4.5vw, 4.25rem);
+  overflow-wrap: normal;
+  text-wrap: wrap;
+}
 
 .detail-purchase {
+  grid-area: purchase;
   display: grid;
   justify-items: start;
   gap: var(--espaco-3);
-  margin-top: var(--espaco-6);
-  padding-top: var(--espaco-5);
+  padding-top: var(--espaco-3);
   border-top: 1px solid var(--linha-escura-destaque);
 }
 
 .detail-price { font-size: 1.125rem; font-weight: 600; }
 .detail-muted { color: var(--texto-secundario); }
 
-.detail-photo { grid-area: photo; margin: 0; }
-.detail-photo img {
-  display: block;
-  width: 100%;
-  height: auto;
+.detail-photo {
+  grid-area: photo;
+  margin: 0;
+  aspect-ratio: 1;
+  overflow: hidden;
   border-radius: var(--raio);
   background: var(--madeira);
 }
-.detail-photo figcaption { margin-top: var(--espaco-2); color: var(--texto-secundario); font-size: 0.875rem; }
+.detail-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
 
 @media (max-width: 48rem) {
-  .detail-opening-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'summary' 'photo'; }
-  .detail-summary h1 { max-inline-size: 14ch; text-wrap: wrap; }
+  .detail-opening-grid, .product-opening .detail-opening-grid {
+    grid-template-columns: minmax(0, 36%) minmax(0, 1fr);
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas: 'photo title' 'photo purchase' 'description description';
+    gap: var(--espaco-3);
+  }
+
+  .detail-purchase .button { padding-inline: var(--espaco-3); }
 }

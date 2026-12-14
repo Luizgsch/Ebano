@@ -3,14 +3,16 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Produto individual 2 · Ébano Essentials</title>
+    <title>Poção de Bolso Afrodite · Ébano Essentials</title>
     <link rel="icon" type="image/svg+xml" href="../identidade/ebano-fruto-laranja.svg">
     <link rel="stylesheet" href="../base.css">
-    <link rel="stylesheet" href="../navegacao.css">
-    <link rel="stylesheet" href="../detalhe.css">
-    <link rel="stylesheet" href="../produto.css">
+    <link rel="stylesheet" href="../navegacao.css?v=2">
+    <link rel="stylesheet" href="../detalhe.css?v=3">
+    <link rel="stylesheet" href="../produto.css?v=3">
     <link rel="stylesheet" href="../rodape.css">
     <script src="../navegacao.js" defer></script>
+    <script src="../carrinho-config.js" defer></script>
+    <script src="../carrinho.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -19,6 +21,7 @@
         <a class="brand" href="../index.html" aria-label="Ébano Essentials — página inicial">
           <img src="../identidade/ebano-horizontal-branca.svg" width="8419" height="1913" alt="">
         </a>
+        <a class="header-cart" href="../carrinho.html"><img src="../identidade/carrinho.svg" alt="" width="20" height="20"><span class="header-cart-label">Carrinho</span> <span data-cart-count>0</span></a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" hidden>
           <span class="menu-icon" aria-hidden="true"></span>
           <span class="menu-caption">Menu</span>
@@ -43,35 +46,62 @@
             <a class="text-link" href="../index.html#produtos">Voltar à vitrine</a>
           </div>
           <div class="detail-opening-grid">
-            <div class="detail-summary">
-              <h1 id="titulo-produto">Produto individual 2</h1>
-              <p class="detail-description">Nome comercial e descrição a confirmar.</p>
-              <div class="detail-purchase">
-                <p class="detail-price">Preço a confirmar</p>
-                <button class="button" type="button" disabled>Comprar na loja Ébano</button>
-                <p class="detail-muted">A compra será feita na Nuvemshop. Link a confirmar.</p>
-              </div>
+            <h1 class="detail-title" id="titulo-produto">Poção de Bolso Afrodite</h1>
+            <div class="detail-purchase">
+              <p class="detail-price">R$ 49,00</p>
+              <button class="button" type="button" data-add-cart="produto-2">Adicionar ao carrinho</button>
+              <p class="detail-muted" data-cart-status role="status"></p>
+            </div>
+            <div class="official-description">
+              <h2 id="titulo-descricao">Descrição</h2>
+              <p><em>Seu ritual de presen&ccedil;a e magnetismo, onde voc&ecirc; estiver.</em></p>
+              <p>A mesma alquimia bot&acirc;nica do Elixir de Afrodite, agora em vers&atilde;o port&aacute;til para acompanhar a sua rotina. Feita para aqueles momentos em que o dia acelera e voc&ecirc; precisa silenciar o barulho de fora, baixar a guarda e voltar para o seu pr&oacute;prio centro em segundos.</p>
+              <p>Basta deslizar nos pulsos, nuca ou atr&aacute;s das orelhas e respirar fundo para reativar a sua calma, a intui&ccedil;&atilde;o e o seu magnetismo natural: no trabalho, antes de um encontro ou sempre que precisar de uma pausa s&oacute; sua.</p>
+              <ul>
+              <li>
+              <p><strong>Composi&ccedil;&atilde;o:</strong> &Oacute;leo vegetal de am&ecirc;ndoas doces, &oacute;leos essenciais de lavanda e s&acirc;ndalo e flores bot&acirc;nicas desidratadas.</p>
+              </li>
+              <li>
+              <p><strong>Como usar:</strong> Deslize a esfera roll-on sobre os pontos de pulsa&ccedil;&atilde;o (pulsos, pesco&ccedil;o e t&ecirc;mporas), aproxime as m&atilde;os do rosto e inspire profundamente tr&ecirc;s vezes.</p>
+              </li>
+              <li>
+              <p><strong>Volume:</strong> 10 ml (ideal para levar na bolsa ou n&eacute;cessaire).</p>
+              </li>
+              </ul>
             </div>
             <figure class="detail-photo">
-              <img src="../imagens/produto-2-provisorio.jpg" width="640" height="640" fetchpriority="high" alt="Pote redondo de cerâmica clara sobre linho.">
-              <figcaption>Imagem ilustrativa da prévia</figcaption>
+              <img src="../imagens/produto-2-oficial-1.jpg" width="1024" height="1536" alt="Poção de Bolso Afrodite" fetchpriority="high">
             </figure>
           </div>
         </div>
       </section>
 
-      <div class="product-information">
-        <div class="container product-information-grid">
-          <section aria-labelledby="titulo-uso">
-            <h2 id="titulo-uso">Modo de uso</h2>
-            <p>Orientações de uso a confirmar com a Ébano.</p>
-          </section>
-          <section aria-labelledby="titulo-composicao">
-            <h2 id="titulo-composicao">Ingredientes e composição</h2>
-            <p>Informações de composição a confirmar no rótulo oficial.</p>
-          </section>
+      <section class="container product-suggestions product-suggestions-detail" aria-labelledby="titulo-sugestoes">
+        <h2 id="titulo-sugestoes">Itens sugeridos para acompanhar</h2>
+        <div class="product-suggestions-grid">
+          <a class="product-card" href="../rituais/afrodite.html" aria-label="Ver detalhes do Kit Energia de Afrodite">
+            <img src="../imagens/kit-afrodite-oficial-1.jpg" width="1728" height="3072" alt="Kit Energia de Afrodite" loading="lazy" decoding="async">
+            <div class="product-card__body">
+              <h3>Kit Energia de Afrodite</h3>
+              <span class="text-link product-suggestion-action">Ver detalhes</span>
+            </div>
+          </a>
+          <a class="product-card" href="../produtos/produto-1.html" aria-label="Ver detalhes de Chama de Presença">
+            <img src="../imagens/produto-1-oficial-1.jpg" width="736" height="1104" alt="Chama de Presença" loading="lazy" decoding="async">
+            <div class="product-card__body">
+              <h3>Chama de Presença</h3>
+              <span class="text-link product-suggestion-action">Ver detalhes</span>
+            </div>
+          </a>
+          <a class="product-card" href="../produtos/produto-3.html" aria-label="Ver detalhes de Óleo Elixir de Afrodite">
+            <img src="../imagens/produto-3-oficial-1.png" width="709" height="709" alt="Óleo Elixir de Afrodite" loading="lazy" decoding="async">
+            <div class="product-card__body">
+              <h3>Óleo Elixir de Afrodite</h3>
+              <span class="text-link product-suggestion-action">Ver detalhes</span>
+            </div>
+          </a>
         </div>
-      </div>
+      </section>
     </main>
     <footer class="site-footer surface-dark">
       <div class="container footer-layout">

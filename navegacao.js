@@ -4,7 +4,7 @@ const menuCaption = menuButton.querySelector('.menu-caption');
 const navigation = header.querySelector('.site-nav');
 const navLinks = [...navigation.querySelectorAll('a')];
 const defaultNavLink = navigation.querySelector('[aria-current]');
-const mobile = window.matchMedia('(max-width: 48rem)');
+const mobile = window.matchMedia('(max-width: 56rem)');
 const main = document.querySelector('main');
 
 document.querySelector('.skip-link').addEventListener('click', (event) => {
