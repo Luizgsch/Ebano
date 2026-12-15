@@ -1,5 +1,4 @@
 .intro {
-  --papel-seguinte: var(--ebano-vinho);
   padding-block: clamp(2rem, 5vw, 4rem) var(--espaco-7);
 }
 
@@ -11,7 +10,6 @@
 
 .type-panel {
   padding-block: clamp(2rem, 6vw, 4.5rem);
-  --papel-seguinte: var(--ebano-rosa);
 }
 
 .type-layout {
@@ -48,8 +46,7 @@
 
 .sample-section { padding-block: var(--espaco-7); }
 .sample-palette {
-  --papel-seguinte: var(--ebano-creme);
-  background: var(--ebano-rosa);
+  background: var(--ebano-bege);
 }
 .sample-section h2 { margin-bottom: var(--espaco-5); }
 
@@ -96,7 +93,7 @@
   border-bottom: 1px solid var(--linha);
 }
 .space-scale dd { display: flex; align-items: center; gap: var(--espaco-2); margin: 0; }
-.space-scale span { width: var(--step); height: 0.5rem; background: var(--ebano-queimado); }
+.space-scale span { width: var(--step); height: 0.5rem; background: var(--ebano-castanho); }
 
 @media (max-width: 50rem) {
   .palette { grid-template-columns: repeat(3, minmax(0, 1fr)); }

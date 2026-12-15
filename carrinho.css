@@ -1,12 +1,10 @@
 .cart-opening {
-  --papel-seguinte: var(--ebano-rosa);
   --ramo-opacidade: 0.24;
   --ramo-largura: min(40vw, 18rem);
   padding-block: var(--espaco-5) var(--espaco-8);
 }
 .cart-paper {
-  --papel-seguinte: var(--ebano-vinho);
-  background: var(--ebano-rosa);
+  background: var(--ebano-bege);
 }
 .cart-page {
   display: grid;
@@ -39,8 +37,8 @@
   justify-items: start;
   gap: var(--espaco-2);
 }
-.cart-summary [data-checkout]:not(:disabled) { background: var(--ebano-queimado); }
-.cart-summary [data-checkout]:hover:not(:disabled) { background: var(--ebano-vinho); }
+.cart-summary [data-checkout]:not(:disabled) { background: var(--ebano-castanho); }
+.cart-summary [data-checkout]:hover:not(:disabled) { background: var(--ebano-cafe); }
 .cart-summary [data-cart-subtotal] { font-weight: 600; }
 .cart-announcement { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); }
 

@@ -62,7 +62,6 @@
 }
 
 .product-opening, .kit-opening {
-  --papel-seguinte: var(--ebano-creme);
   --ramo-posicao: auto 0 0 auto;
   --ramo-opacidade: 0.24;
 }

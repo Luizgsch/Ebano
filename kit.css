@@ -66,7 +66,6 @@
   padding-block: clamp(var(--espaco-7), 6vw, var(--espaco-9));
 }
 .kit-ingredients {
-  --papel-seguinte: var(--ebano-queimado);
   background: var(--ebano-creme);
   color: var(--ebano-tinta);
   text-align: center;
@@ -95,12 +94,11 @@
   padding: var(--espaco-5);
   border: 1px solid var(--ebano-cobre);
   border-radius: var(--raio);
-  background: var(--ebano-rosa);
+  background: var(--ebano-bege);
 }
 
 .kit-ritual {
-  --papel-seguinte: var(--ebano-creme);
-  background: var(--ebano-queimado);
+  background: var(--ebano-castanho);
   color: var(--ebano-creme);
 }
 .kit-steps {
@@ -119,12 +117,11 @@
   background: var(--ebano-creme);
   color: var(--ebano-tinta);
 }
-.kit-steps li::marker { color: var(--ebano-queimado); font-weight: 700; }
+.kit-steps li::marker { color: var(--ebano-castanho); font-weight: 700; }
 .kit-steps li::after { --ramo-largura: 6rem; z-index: -1; }
 .kit-steps h3, .kit-steps p { margin-top: var(--espaco-2); }
 #ingredientes, #titulo-descricao { scroll-margin-top: 1rem; }
 .kit-complements {
-  --papel-seguinte: var(--ebano-vinho);
   background: var(--ebano-creme);
 }
 .kit-tail .product-suggestions { margin-top: 0; padding-top: 0; }

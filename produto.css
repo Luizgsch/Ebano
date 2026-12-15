@@ -1,7 +1,5 @@
-.product-opening.product-opening--gallery { --papel-seguinte: var(--ebano-rosa); }
 .product-gallery-paper {
-  --papel-seguinte: var(--ebano-creme);
-  background: var(--ebano-rosa);
+  background: var(--ebano-bege);
 }
 .product-gallery {
   display: grid;
@@ -30,7 +28,6 @@
 }
 .product-suggestions-detail {
   margin-top: 0;
-  --papel-seguinte: var(--ebano-vinho);
   padding-bottom: var(--espaco-8);
   background: var(--ebano-creme);
 }
@@ -41,7 +38,7 @@
   max-inline-size: 68.25rem;
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
-.product-suggestions-grid .product-card { background: var(--ebano-rosa); text-decoration: none; }
+.product-suggestions-grid .product-card { background: var(--ebano-bege); text-decoration: none; }
 .product-suggestions-grid .product-card:hover { border-color: var(--cafe); }
 .product-suggestions img {
   display: block;

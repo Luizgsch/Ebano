@@ -1,27 +1,27 @@
 :root {
-  --aquarela-vinho: url('identidade/aquarela-vinho-desktop.webp');
-  --aquarela-creme: url('identidade/aquarela-creme-desktop.webp');
-  --aquarela-rosa: url('identidade/aquarela-rosa-desktop.webp');
-  --aquarela-queimado: url('identidade/aquarela-queimado-desktop.webp');
+  --aquarela-cafe: url('identidade/aquarela-cafe-desktop.webp');
+  --aquarela-marfim: url('identidade/aquarela-marfim-desktop.webp');
+  --aquarela-bege: url('identidade/aquarela-bege-desktop.webp');
+  --aquarela-castanho: url('identidade/aquarela-castanho-desktop.webp');
   --aquarela-altura: 40rem;
 }
 
 .site-header, .site-footer, .detail-opening, .about-opening, .cart-opening, .type-panel {
-  --aquarela: var(--aquarela-vinho);
-  --aquarela-base: var(--ebano-vinho);
+  --aquarela: var(--aquarela-cafe);
+  --aquarela-base: var(--ebano-cafe);
 }
 .home-story, .about-story, .kit-ingredients, .kit-complements,
 .product-suggestions-detail, .nav-preview, .intro, .sample-paper {
-  --aquarela: var(--aquarela-creme);
+  --aquarela: var(--aquarela-marfim);
   --aquarela-base: var(--ebano-creme);
 }
 .cart-paper, .product-gallery-paper, .sample-palette {
-  --aquarela: var(--aquarela-rosa);
-  --aquarela-base: var(--ebano-rosa);
+  --aquarela: var(--aquarela-bege);
+  --aquarela-base: var(--ebano-bege);
 }
 .newsletter, .kit-ritual {
-  --aquarela: var(--aquarela-queimado);
-  --aquarela-base: var(--ebano-queimado);
+  --aquarela: var(--aquarela-castanho);
+  --aquarela-base: var(--ebano-castanho);
 }
 
 .site-header, .site-footer, .detail-opening, .about-opening, .cart-opening, .type-panel,
@@ -30,34 +30,6 @@
 .newsletter, .kit-ritual {
   background-color: var(--aquarela-base);
   background-image: linear-gradient(transparent 58%, var(--aquarela-base)), var(--aquarela);
-  background-position: center var(--aquarela-inicio, 0px);
-  background-size: 100% var(--aquarela-altura);
-  background-repeat: no-repeat;
-}
-
-.ebano-rasgo + :is(.home-story, .about-story, .kit-ingredients, .kit-ritual, .kit-complements,
-  .product-suggestions-detail, .product-gallery-paper, .newsletter, .cart-paper, .type-panel,
-  .sample-palette, .sample-paper),
-.site-footer {
-  --aquarela-inicio: calc(1px - var(--recorte-altura));
-}
-
-.catalogue, .about-opening, .kit-opening, .kit-ritual,
-.product-opening:not(.product-opening--gallery), .product-gallery-paper, .sample-palette {
-  --aquarela-seguinte: var(--aquarela-creme);
-}
-.cart-opening, .product-opening--gallery, .type-panel {
-  --aquarela-seguinte: var(--aquarela-rosa);
-}
-.home-story, .kit-ingredients { --aquarela-seguinte: var(--aquarela-queimado); }
-.newsletter, .about-story, .kit-complements, .product-suggestions-detail,
-.cart-paper, .nav-preview, .intro {
-  --aquarela-seguinte: var(--aquarela-vinho);
-}
-
-.ebano-rasgo::after {
-  /* Mesma imagem e escala do painel seguinte, com a primeira faixa recortada pela máscara aprovada. */
-  background-image: var(--aquarela-seguinte, url('identidade/papel-discreto-grao.webp'));
   background-position: center top;
   background-size: 100% var(--aquarela-altura);
   background-repeat: no-repeat;
@@ -65,10 +37,10 @@
 
 @media (max-width: 48rem) {
   :root {
-    --aquarela-vinho: url('identidade/aquarela-vinho-movel.webp');
-    --aquarela-creme: url('identidade/aquarela-creme-movel.webp');
-    --aquarela-rosa: url('identidade/aquarela-rosa-movel.webp');
-    --aquarela-queimado: url('identidade/aquarela-queimado-movel.webp');
+    --aquarela-cafe: url('identidade/aquarela-cafe-movel.webp');
+    --aquarela-marfim: url('identidade/aquarela-marfim-movel.webp');
+    --aquarela-bege: url('identidade/aquarela-bege-movel.webp');
+    --aquarela-castanho: url('identidade/aquarela-castanho-movel.webp');
     --aquarela-altura: 47rem;
   }
 }

@@ -11,18 +11,7 @@
 
 .skip-link:focus { translate: none; }
 
-.site-header { position: relative; }
-.site-header::after {
-  position: absolute;
-  z-index: 1;
-  inset: auto 0 -0.125rem;
-  height: 0.875rem;
-  background: var(--ebano-cobre);
-  mask: var(--recorte-4) center / auto 100% repeat-x;
-  opacity: 0.48;
-  content: '';
-  pointer-events: none;
-}
+.site-header { border-block-end: 1px solid var(--linha); }
 
 .header-cart {
   display: inline-flex;
@@ -146,7 +135,6 @@
 .menu-toggle[aria-expanded='true'] .menu-icon::after { transform: rotate(-45deg); }
 
 .nav-preview {
-  --papel-seguinte: var(--ebano-vinho);
   display: none;
   padding-block: var(--espaco-8);
 }

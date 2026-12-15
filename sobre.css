@@ -1,5 +1,4 @@
 .about-opening {
-  --papel-seguinte: var(--ebano-creme);
   --ramo-posicao: auto auto 0 0;
   --ramo-opacidade: 0.22;
   padding-block: clamp(var(--espaco-7), 6vw, var(--espaco-9));
@@ -29,7 +28,6 @@
 .about-photo figcaption { margin-top: var(--espaco-2); color: var(--texto-secundario); font-size: 0.875rem; }
 
 .about-story {
-  --papel-seguinte: var(--ebano-vinho);
   padding-block: clamp(var(--espaco-7), 6vw, var(--espaco-9));
   background: var(--ebano-creme);
 }
