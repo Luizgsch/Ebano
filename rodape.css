@@ -1,6 +1,5 @@
 .site-footer {
   padding-block: var(--espaco-6) var(--espaco-7);
-  border-top: 1px solid var(--linha-escura-destaque);
 }
 
 .footer-layout {

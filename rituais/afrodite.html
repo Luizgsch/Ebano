@@ -5,12 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Kit Energia de Afrodite · Ébano Essentials</title>
     <link rel="icon" type="image/svg+xml" href="../identidade/ebano-fruto-laranja.svg">
-    <link rel="stylesheet" href="../base.css">
-    <link rel="stylesheet" href="../navegacao.css?v=2">
-    <link rel="stylesheet" href="../detalhe.css?v=3">
-    <link rel="stylesheet" href="../kit.css?v=3">
-    <link rel="stylesheet" href="../produto.css?v=3">
-    <link rel="stylesheet" href="../rodape.css">
+    <link rel="stylesheet" href="../base.css?v=7">
+    <link rel="stylesheet" href="../navegacao.css?v=7">
+    <link rel="stylesheet" href="../detalhe.css?v=5">
+    <link rel="stylesheet" href="../kit.css?v=8">
+    <link rel="stylesheet" href="../produto.css?v=5">
+    <link rel="stylesheet" href="../rodape.css?v=5">
+    <link rel="stylesheet" href="../aquarela.css">
     <script src="../navegacao.js" defer></script>
     <script src="../carrinho-config.js" defer></script>
     <script src="../carrinho.js" defer></script>
@@ -40,7 +41,7 @@
     </header>
 
     <main id="conteudo" tabindex="-1">
-      <section class="detail-opening surface-dark" aria-labelledby="titulo-kit">
+      <section class="detail-opening kit-opening surface-dark ebano-ramo ebano-rasgo" aria-labelledby="titulo-kit">
         <div class="container">
           <div class="page-return">
             <a class="button button-secondary" href="../index.html">Voltar à página inicial</a>
@@ -48,27 +49,17 @@
           </div>
           <div class="detail-opening-grid">
             <h1 class="detail-title" id="titulo-kit">Kit Energia de Afrodite</h1>
+            <div class="kit-summary">
+              <p>Velas, quartzo rosa, uma infusão floral e o Óleo Elixir de Afrodite para um momento de autocuidado.</p>
+              <nav class="kit-jump" aria-label="Nesta página">
+                <a href="#ingredientes">Ingredientes</a>
+                <a href="#titulo-descricao">Como fazer o ritual</a>
+              </nav>
+            </div>
             <div class="detail-purchase">
               <p class="detail-price">R$ 189,00</p>
               <button class="button" type="button" data-add-cart="kit-afrodite">Adicionar ao carrinho</button>
               <p class="detail-muted" data-cart-status role="status"></p>
-            </div>
-            <div class="official-description">
-              <h2 id="titulo-descricao">Descrição</h2>
-              <p>O seu ritual:</p>
-              <ul>
-              <li>Prepare o altar (Velas &amp; Quartzo Rosa) Acenda as velas e deixe o quartzo rosa por perto para vibrar amor-pr&oacute;prio e suavidade. </li>
-              </ul>
-              <p>A chama rosa convida ao acolhimento e ao amor-pr&oacute;prio; a vermelha desperta a vitalidade e a sua presen&ccedil;a.</p>
-              <ul>
-              <li>Prepare a infus&atilde;o (Camomila, Rosas, Lavanda &amp; Cravos) Despeje &aacute;gua quente sobre as ervas e abafe por alguns minutos. </li>
-              </ul>
-              <p>Beba o ch&aacute; devagar, sentindo o aroma floral e o calor do cravo relaxarem a mente e aquecerem por dentro.</p>
-              <ul>
-              <li>Com o corpo mais leve, aque&ccedil;a algumas gotas do &Oacute;leo Elixir de Afrodite entre as m&atilde;os, inspire fundo e espalhe no pesco&ccedil;o, colo, pulsos ou onde sentir, com toque lento e intencional.</li>
-              </ul>
-              <p>Um lembrete f&iacute;sico da for&ccedil;a e da beleza </p>
-              <p>que j&aacute; moram em voc&ecirc;.</p>
             </div>
             <figure class="detail-photo">
               <img src="../imagens/kit-afrodite-oficial-1.jpg" width="1728" height="3072" alt="Kit Energia de Afrodite" fetchpriority="high">
@@ -77,6 +68,43 @@
         </div>
       </section>
 
+      <section class="kit-ingredients ebano-ramo ebano-rasgo ebano-rasgo--suave" id="ingredientes" aria-labelledby="titulo-ingredientes">
+        <div class="container">
+          <h2 id="titulo-ingredientes">Ingredientes</h2>
+          <p>Composição da infusão do kit</p>
+          <ul class="kit-botanicals">
+            <li><img src="../imagens/infusao-aquarela-camomila.webp" width="480" height="480" alt="" loading="lazy" decoding="async">Camomila</li>
+            <li><img src="../imagens/infusao-aquarela-rosas.webp" width="480" height="480" alt="" loading="lazy" decoding="async">Rosas</li>
+            <li><img src="../imagens/infusao-aquarela-lavanda.webp" width="480" height="480" alt="" loading="lazy" decoding="async">Lavanda</li>
+            <li><img src="../imagens/infusao-aquarela-cravos.webp" width="480" height="480" alt="" loading="lazy" decoding="async">Cravos</li>
+          </ul>
+          <div class="kit-contents">
+            <h3>O que vem no kit</h3>
+            <p>Velas rosa e vermelha, quartzo rosa, infusão floral e Óleo Elixir de Afrodite.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="kit-ritual surface-dark ebano-rasgo" aria-labelledby="titulo-descricao">
+        <div class="container">
+          <h2 id="titulo-descricao">Como fazer o ritual</h2>
+          <ol class="kit-steps">
+            <li>
+              <h3>Preparar o altar</h3>
+              <p>Acenda as velas e deixe o quartzo rosa por perto. A chama rosa convida ao acolhimento e ao amor-próprio. A vermelha desperta a vitalidade e a presença.</p>
+            </li>
+            <li>
+              <h3>Preparar a infusão</h3>
+              <p>Despeje água quente sobre a camomila, as rosas, a lavanda e os cravos. Abafe por alguns minutos e beba devagar, sentindo o aroma floral e o calor do cravo.</p>
+            </li>
+            <li>
+              <h3>Aplicar o óleo</h3>
+              <p>Aqueça algumas gotas do Óleo Elixir de Afrodite entre as mãos, inspire fundo e espalhe no pescoço, colo ou pulsos, com toque lento e intencional.</p>
+              <p>Um lembrete físico da força e da beleza que já moram em você.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
 
       <!-- Reativar esta seção quando o vídeo do ritual e o unboxing estiverem autorizados.
       <section class="kit-media surface-dark" aria-labelledby="titulo-videos">
@@ -98,6 +126,7 @@
       </section>
       -->
 
+      <div class="kit-complements ebano-rasgo ebano-rasgo--suave">
       <div class="container kit-tail">
         <!-- Reativar os tipos de relato que já tiverem conteúdo autorizado.
         <section class="kit-relatos" aria-labelledby="titulo-relatos">
@@ -135,6 +164,7 @@
             </a>
           </div>
         </section>
+      </div>
       </div>
     </main>
     <footer class="site-footer surface-dark">

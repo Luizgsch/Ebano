@@ -1,5 +1,6 @@
 .intro {
-  padding-block: clamp(2rem, 5vw, 4rem) var(--espaco-6);
+  --papel-seguinte: var(--ebano-vinho);
+  padding-block: clamp(2rem, 5vw, 4rem) var(--espaco-7);
 }
 
 .intro p {
@@ -10,7 +11,7 @@
 
 .type-panel {
   padding-block: clamp(2rem, 6vw, 4.5rem);
-  border-bottom: 1px solid var(--ambar);
+  --papel-seguinte: var(--ebano-rosa);
 }
 
 .type-layout {
@@ -46,6 +47,10 @@
 .type-details small { display: block; font-size: 0.9375rem; color: var(--texto-secundario); }
 
 .sample-section { padding-block: var(--espaco-7); }
+.sample-palette {
+  --papel-seguinte: var(--ebano-creme);
+  background: var(--ebano-rosa);
+}
 .sample-section h2 { margin-bottom: var(--espaco-5); }
 
 .palette {
@@ -75,7 +80,6 @@
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--espaco-7);
-  border-top: 1px solid var(--linha);
 }
 
 .actions { display: flex; flex-wrap: wrap; gap: var(--espaco-3); margin-bottom: var(--espaco-5); }
@@ -92,7 +96,7 @@
   border-bottom: 1px solid var(--linha);
 }
 .space-scale dd { display: flex; align-items: center; gap: var(--espaco-2); margin: 0; }
-.space-scale span { width: var(--step); height: 0.5rem; background: var(--oliva); }
+.space-scale span { width: var(--step); height: 0.5rem; background: var(--ebano-queimado); }
 
 @media (max-width: 50rem) {
   .palette { grid-template-columns: repeat(3, minmax(0, 1fr)); }

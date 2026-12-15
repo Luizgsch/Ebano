@@ -5,11 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Óleo Elixir de Afrodite · Ébano Essentials</title>
     <link rel="icon" type="image/svg+xml" href="../identidade/ebano-fruto-laranja.svg">
-    <link rel="stylesheet" href="../base.css">
-    <link rel="stylesheet" href="../navegacao.css?v=2">
-    <link rel="stylesheet" href="../detalhe.css?v=3">
-    <link rel="stylesheet" href="../produto.css?v=3">
-    <link rel="stylesheet" href="../rodape.css">
+    <link rel="stylesheet" href="../base.css?v=7">
+    <link rel="stylesheet" href="../navegacao.css?v=7">
+    <link rel="stylesheet" href="../detalhe.css?v=5">
+    <link rel="stylesheet" href="../produto.css?v=5">
+    <link rel="stylesheet" href="../rodape.css?v=5">
+    <link rel="stylesheet" href="../aquarela.css">
     <script src="../navegacao.js" defer></script>
     <script src="../carrinho-config.js" defer></script>
     <script src="../carrinho.js" defer></script>
@@ -39,7 +40,7 @@
     </header>
 
     <main id="conteudo" tabindex="-1">
-      <section class="detail-opening product-opening surface-dark" aria-labelledby="titulo-produto">
+      <section class="detail-opening product-opening product-opening--gallery surface-dark ebano-ramo ebano-rasgo" aria-labelledby="titulo-produto">
         <div class="container">
           <div class="page-return">
             <a class="button button-secondary" href="../index.html">Voltar à página inicial</a>
@@ -76,35 +77,39 @@
         </div>
       </section>
 
-      <div class="container product-gallery" role="group" aria-label="Mais fotos de Óleo Elixir de Afrodite">
-        <img src="../imagens/produto-3-oficial-2.png" width="709" height="709" alt="Óleo Elixir de Afrodite" loading="lazy" decoding="async">
-        <img src="../imagens/produto-3-oficial-3.png" width="709" height="709" alt="Óleo Elixir de Afrodite" loading="lazy" decoding="async">
+      <div class="product-gallery-paper ebano-rasgo ebano-rasgo--suave">
+        <div class="container product-gallery" role="group" aria-label="Mais fotos de Óleo Elixir de Afrodite">
+          <img src="../imagens/produto-3-oficial-2.png" width="709" height="709" alt="Óleo Elixir de Afrodite" loading="lazy" decoding="async">
+          <img src="../imagens/produto-3-oficial-3.png" width="709" height="709" alt="Óleo Elixir de Afrodite" loading="lazy" decoding="async">
+        </div>
       </div>
 
-      <section class="container product-suggestions product-suggestions-detail" aria-labelledby="titulo-sugestoes">
-        <h2 id="titulo-sugestoes">Itens sugeridos para acompanhar</h2>
-        <div class="product-suggestions-grid">
-          <a class="product-card" href="../rituais/afrodite.html" aria-label="Ver detalhes do Kit Energia de Afrodite">
-            <img src="../imagens/kit-afrodite-oficial-1.jpg" width="1728" height="3072" alt="Kit Energia de Afrodite" loading="lazy" decoding="async">
-            <div class="product-card__body">
-              <h3>Kit Energia de Afrodite</h3>
-              <span class="text-link product-suggestion-action">Ver detalhes</span>
-            </div>
-          </a>
-          <a class="product-card" href="../produtos/produto-1.html" aria-label="Ver detalhes de Chama de Presença">
-            <img src="../imagens/produto-1-oficial-1.jpg" width="736" height="1104" alt="Chama de Presença" loading="lazy" decoding="async">
-            <div class="product-card__body">
-              <h3>Chama de Presença</h3>
-              <span class="text-link product-suggestion-action">Ver detalhes</span>
-            </div>
-          </a>
-          <a class="product-card" href="../produtos/produto-2.html" aria-label="Ver detalhes de Poção de Bolso Afrodite">
-            <img src="../imagens/produto-2-oficial-1.jpg" width="1024" height="1536" alt="Poção de Bolso Afrodite" loading="lazy" decoding="async">
-            <div class="product-card__body">
-              <h3>Poção de Bolso Afrodite</h3>
-              <span class="text-link product-suggestion-action">Ver detalhes</span>
-            </div>
-          </a>
+      <section class="product-suggestions product-suggestions-detail ebano-ramo ebano-rasgo ebano-rasgo--suave" data-recorte="galeria" aria-labelledby="titulo-sugestoes">
+        <div class="container">
+          <h2 id="titulo-sugestoes">Itens sugeridos para acompanhar</h2>
+          <div class="product-suggestions-grid">
+            <a class="product-card" href="../rituais/afrodite.html" aria-label="Ver detalhes do Kit Energia de Afrodite">
+              <img src="../imagens/kit-afrodite-oficial-1.jpg" width="1728" height="3072" alt="Kit Energia de Afrodite" loading="lazy" decoding="async">
+              <div class="product-card__body">
+                <h3>Kit Energia de Afrodite</h3>
+                <span class="text-link product-suggestion-action">Ver detalhes</span>
+              </div>
+            </a>
+            <a class="product-card" href="../produtos/produto-1.html" aria-label="Ver detalhes de Chama de Presença">
+              <img src="../imagens/produto-1-oficial-1.jpg" width="736" height="1104" alt="Chama de Presença" loading="lazy" decoding="async">
+              <div class="product-card__body">
+                <h3>Chama de Presença</h3>
+                <span class="text-link product-suggestion-action">Ver detalhes</span>
+              </div>
+            </a>
+            <a class="product-card" href="../produtos/produto-2.html" aria-label="Ver detalhes de Poção de Bolso Afrodite">
+              <img src="../imagens/produto-2-oficial-1.jpg" width="1024" height="1536" alt="Poção de Bolso Afrodite" loading="lazy" decoding="async">
+              <div class="product-card__body">
+                <h3>Poção de Bolso Afrodite</h3>
+                <span class="text-link product-suggestion-action">Ver detalhes</span>
+              </div>
+            </a>
+          </div>
         </div>
       </section>
     </main>

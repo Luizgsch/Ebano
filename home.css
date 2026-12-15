@@ -2,7 +2,6 @@
   display: grid;
   grid-template-columns: 44fr 56fr;
   min-height: clamp(28rem, 44vw, 40rem);
-  border-bottom: 1px solid var(--ambar);
 }
 
 .home-hero__content {
@@ -169,4 +168,75 @@
 @media (max-width: 23rem) {
   .catalogue-grid { grid-template-columns: minmax(0, 1fr); }
   .catalogue-grid img { aspect-ratio: 4 / 3; }
+}
+
+.home-hero {
+  --ramo-posicao: auto auto 0 0;
+  --ramo-opacidade: 0.24;
+  border-bottom: 0;
+}
+.home {
+  --papel-altura: 64px;
+  --papel-borda: url('identidade/papel-fibroso-desktop.webp');
+}
+.home-hero {
+  background: var(--ebano-vinho) var(--aquarela-vinho) center / 100% 100% no-repeat;
+}
+.home-hero__content { position: relative; z-index: 1; }
+.home-hero__photo {
+  isolation: isolate;
+  background: transparent;
+}
+.home-hero__photo img {
+  mask: linear-gradient(90deg, transparent, #000 32%);
+}
+.home-hero__photo figcaption {
+  z-index: 1;
+  inset-block: auto calc(var(--papel-altura) * 0.8 + 0.5rem);
+  background: var(--ebano-vinho);
+}
+.catalogue {
+  --papel-seguinte: var(--ebano-creme);
+  background: transparent;
+  color: var(--ebano-tinta);
+}
+.catalogue-paper {
+  position: absolute;
+  z-index: -2;
+  inset: calc(1px - var(--papel-altura)) 0 0;
+  background: var(--ebano-creme) var(--aquarela-creme) center / 100% 100% no-repeat;
+  /* Uma única pintura atravessa a borda fibrosa e toda a vitrine. */
+  mask:
+    var(--papel-borda) center top / auto var(--papel-altura) repeat-x,
+    linear-gradient(#000 0 0) center bottom / 100% calc(100% - var(--papel-altura) + 1px) no-repeat;
+  pointer-events: none;
+}
+.catalogue::before { --ramo-posicao: auto 0 0 auto; }
+.catalogue .container, .home-story-grid { position: relative; }
+.catalogue-grid .product-card { background: var(--ebano-creme); color: var(--ebano-tinta); }
+.catalogue-grid .catalogue-kit {
+  border-color: var(--ebano-queimado);
+}
+.home-story {
+  --papel-seguinte: var(--ebano-queimado);
+  background: var(--ebano-creme);
+  color: var(--ebano-tinta);
+}
+.home-story::before { --ramo-posicao: 0 0 auto auto; }
+.newsletter {
+  --papel-seguinte: var(--ebano-vinho);
+  --texto-secundario: var(--ebano-creme);
+  background: var(--ebano-queimado);
+}
+@media (min-width: 52.01rem) {
+  .catalogue-grid { grid-template-columns: minmax(0, 1.68fr) repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 48rem) {
+  .home {
+    --papel-altura: 48px;
+    --papel-borda: url('identidade/papel-fibroso-movel.webp');
+  }
+  .home-hero__photo img {
+    mask: linear-gradient(180deg, transparent, #000 38%);
+  }
 }

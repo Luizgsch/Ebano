@@ -1,3 +1,8 @@
+.product-opening.product-opening--gallery { --papel-seguinte: var(--ebano-rosa); }
+.product-gallery-paper {
+  --papel-seguinte: var(--ebano-creme);
+  background: var(--ebano-rosa);
+}
 .product-gallery {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -22,12 +27,12 @@
 .product-suggestions {
   margin-top: var(--espaco-7);
   padding-top: var(--espaco-7);
-  border-top: 1px solid var(--linha);
 }
 .product-suggestions-detail {
   margin-top: 0;
-  padding-bottom: var(--espaco-7);
-  border-top: 0;
+  --papel-seguinte: var(--ebano-vinho);
+  padding-bottom: var(--espaco-8);
+  background: var(--ebano-creme);
 }
 .product-suggestions-grid {
   display: grid;
@@ -36,7 +41,7 @@
   max-inline-size: 68.25rem;
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
-.product-suggestions-grid .product-card { text-decoration: none; }
+.product-suggestions-grid .product-card { background: var(--ebano-rosa); text-decoration: none; }
 .product-suggestions-grid .product-card:hover { border-color: var(--cafe); }
 .product-suggestions img {
   display: block;

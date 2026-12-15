@@ -1,25 +1,49 @@
-.cart-page { padding-block: var(--espaco-6) var(--espaco-8); }
-.cart-page h1 { margin-bottom: var(--espaco-5); }
-.cart-items { list-style: none; margin: 0; padding: 0; }
+.cart-opening {
+  --papel-seguinte: var(--ebano-rosa);
+  --ramo-opacidade: 0.24;
+  --ramo-largura: min(40vw, 18rem);
+  padding-block: var(--espaco-5) var(--espaco-8);
+}
+.cart-paper {
+  --papel-seguinte: var(--ebano-vinho);
+  background: var(--ebano-rosa);
+}
+.cart-page {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  align-items: start;
+  gap: var(--espaco-5);
+  padding-block: var(--espaco-6) var(--espaco-8);
+}
+.cart-items { display: grid; gap: var(--espaco-3); list-style: none; margin: 0; padding: 0; }
+.cart-items:empty { display: none; }
+.cart-items li, .cart-summary {
+  padding: var(--espaco-5);
+  border: 1px solid var(--ebano-cobre);
+  border-radius: var(--raio);
+  background: var(--ebano-creme);
+}
 .cart-items li {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
   gap: var(--espaco-4);
-  padding-block: var(--espaco-5);
-  border-block-start: 1px solid var(--linha);
 }
 .cart-items h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin-bottom: var(--espaco-2); }
 .cart-controls { display: flex; flex-wrap: wrap; align-items: center; gap: var(--espaco-2); }
 .cart-controls .button { padding-inline: var(--espaco-3); }
 .cart-controls span { min-inline-size: 2ch; text-align: center; }
 .cart-summary {
-  margin-block-start: var(--espaco-5);
-  padding-block-start: var(--espaco-5);
-  border-block-start: 1px solid var(--linha);
   display: grid;
   justify-items: start;
   gap: var(--espaco-2);
 }
+.cart-summary [data-checkout]:not(:disabled) { background: var(--ebano-queimado); }
+.cart-summary [data-checkout]:hover:not(:disabled) { background: var(--ebano-vinho); }
+.cart-summary [data-cart-subtotal] { font-weight: 600; }
 .cart-announcement { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); }
+
+@media (max-width: 48rem) {
+  .cart-page { grid-template-columns: minmax(0, 1fr); }
+}
