@@ -6,11 +6,11 @@
   --aquarela-altura: 40rem;
 }
 
-.site-header, .site-footer, .detail-opening, .about-opening, .cart-opening, .type-panel {
+.site-footer, .detail-opening, .about-opening, .cart-opening, .type-panel {
   --aquarela: var(--aquarela-cafe);
   --aquarela-base: var(--ebano-cafe);
 }
-.home-story, .about-story, .kit-ingredients, .kit-complements,
+.about-story, .kit-ingredients, .kit-complements,
 .product-suggestions-detail, .nav-preview, .intro, .sample-paper {
   --aquarela: var(--aquarela-marfim);
   --aquarela-base: var(--ebano-creme);
@@ -24,8 +24,8 @@
   --aquarela-base: var(--ebano-castanho);
 }
 
-.site-header, .site-footer, .detail-opening, .about-opening, .cart-opening, .type-panel,
-.home-story, .about-story, .kit-ingredients, .kit-complements, .product-suggestions-detail,
+.site-footer, .detail-opening, .about-opening, .cart-opening, .type-panel,
+.about-story, .kit-ingredients, .kit-complements, .product-suggestions-detail,
 .nav-preview, .intro, .sample-paper, .cart-paper, .product-gallery-paper, .sample-palette,
 .newsletter, .kit-ritual {
   background-color: var(--aquarela-base);

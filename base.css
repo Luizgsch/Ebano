@@ -169,10 +169,9 @@ p { max-inline-size: 65ch; margin: 0; }
   inset: var(--ramo-posicao, auto 0 0 auto);
   width: var(--ramo-largura, min(27vw, 22rem));
   aspect-ratio: 1;
-  background: var(--ebano-areia);
-  mask: url('identidade/ramo-ebano.svg') center / contain no-repeat;
+  background: url('identidade/ramo-contorno-branco.webp') right bottom / contain no-repeat;
   z-index: -1;
-  opacity: var(--ramo-opacidade, 0.085);
+  opacity: var(--ramo-opacidade, 0.32);
   content: '';
   pointer-events: none;
 }

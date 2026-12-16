@@ -5,16 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Ébano Essentials · Prévia</title>
     <link rel="icon" type="image/svg+xml" href="identidade/ebano-fruto-laranja.svg">
-    <link rel="stylesheet" href="base.css?v=9">
-    <link rel="stylesheet" href="navegacao.css?v=9">
-    <link rel="stylesheet" href="home.css?v=9">
+    <link rel="stylesheet" href="base.css?v=12">
+    <link rel="stylesheet" href="navegacao.css?v=12">
+    <link rel="stylesheet" href="home.css?v=20">
     <link rel="stylesheet" href="rodape.css?v=9">
-    <link rel="stylesheet" href="aquarela.css?v=9">
-    <script src="navegacao.js" defer></script>
+    <link rel="stylesheet" href="aquarela.css?v=10">
+    <script src="navegacao.js?v=3" defer></script>
     <script src="carrinho-config.js" defer></script>
     <script src="carrinho.js" defer></script>
   </head>
-  <body>
+  <body class="home-page">
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
     <header class="site-header surface-dark">
       <div class="container header-layout">
@@ -31,7 +31,7 @@
             <li><a href="#inicio" aria-current="page">Início</a></li>
             <li><a href="#produtos">Produtos</a></li>
             <li><a href="rituais/afrodite.html">Kit de Afrodite</a></li>
-            <li><a href="sobre.html">Sobre a Ébano</a></li>
+            <li><a href="#sobre">Sobre a Ébano</a></li>
             <li><a href="#meus-pedidos">Meus pedidos</a></li>
           </ul>
         </nav>
@@ -50,23 +50,41 @@
       </section>
 
       <div class="home" id="inicio" tabindex="-1">
-        <section class="home-hero surface-dark ebano-ramo ebano-divisoria" aria-labelledby="titulo-home">
-          <div class="home-hero__content">
-            <h1 id="titulo-home">Um tempo para voltar a&nbsp;si</h1>
-            <p>Cosméticos naturais e rituais de autocuidado.</p>
-            <a class="button" href="rituais/afrodite.html">Conheça o ritual</a>
+        <section class="home-hero" aria-labelledby="titulo-home">
+          <div class="container home-hero__layout">
+            <div class="home-hero__content">
+              <h1 id="titulo-home">Um tempo para voltar a si</h1>
+              <p>Cosméticos naturais e rituais de autocuidado. Conheça o Kit de Afrodite e prepare um momento de pausa com óleo corporal, infusão e luz de vela.</p>
+              <div class="home-hero__actions">
+                <a class="button" href="rituais/afrodite.html">Conheça o Kit de Afrodite</a>
+              </div>
+            </div>
+            <figure class="home-hero__photo">
+              <picture>
+                <source media="(max-width: 48rem)" srcset="imagens/hero-afrodite-ritual-mobile.webp" width="690" height="460">
+                <img src="imagens/hero-afrodite-ritual.webp" width="1440" height="960" fetchpriority="high"
+                  alt="Elixir de Afrodite, infusão de ervas e duas velas entre pedras, folhagens e uma rosa.">
+              </picture>
+            </figure>
+            <ul class="home-hero__highlights" aria-label="Itens do Kit de Afrodite">
+              <li>
+                <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M14 9V6a2 2 0 0 1 4 0v3m-6 4h8v-4h-8zm1 0v3l-3 3v8h12v-8l-3-3v-3m-9 8h12"/></svg>
+                Óleo corporal
+              </li>
+              <li>
+                <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 16h17v3a7 7 0 0 1-7 7h-3a7 7 0 0 1-7-7zm17 1h2a3 3 0 0 1 0 6h-3M5 28h20m-11-14c0-5 3-8 8-9-1 5-3 8-8 9zm0 0c-4-1-5-4-5-7 4 1 6 4 5 7z"/></svg>
+                Infusão botânica
+              </li>
+              <li>
+                <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M10 16h12v12H10zm6 0v-3m0-10c2 3 4 5 4 7a4 4 0 1 1-8 0c0-2 2-4 4-7zM7 28h18"/></svg>
+                Velas do ritual
+              </li>
+            </ul>
           </div>
-          <figure class="home-hero__photo">
-            <img src="imagens/abertura-provisoria-1536.jpg"
-              srcset="imagens/abertura-provisoria-768.jpg 768w, imagens/abertura-provisoria-1536.jpg 1536w"
-              sizes="(max-width: 48rem) 100vw, 56vw"
-              width="1536" height="1024" fetchpriority="high"
-              alt="Frasco âmbar e vela acesa sobre linho em uma mesa de madeira.">
-            <figcaption>Imagem ilustrativa da prévia</figcaption>
-          </figure>
         </section>
 
-        <section class="catalogue ebano-ramo ebano-divisoria" id="produtos" aria-labelledby="titulo-vitrine" tabindex="-1">
+        <section class="catalogue ebano-divisoria" id="produtos" aria-labelledby="titulo-vitrine" tabindex="-1">
+          <div class="catalogue-paper" aria-hidden="true"></div>
           <div class="container">
             <h2 id="titulo-vitrine">Produtos</h2>
             <div class="catalogue-grid">
@@ -106,30 +124,31 @@
           </div>
         </section>
 
-        <section class="home-story ebano-ramo ebano-divisoria" aria-labelledby="titulo-historia">
-          <div class="container home-story-grid">
-            <h2 id="titulo-historia">Sobre a Ébano</h2>
-            <div>
-              <p>A Ébano nasceu com uma proposta de cosméticos naturais e passou a criar rituais de autocuidado.</p>
-              <a class="text-link" href="sobre.html">Conheça a história da Ébano</a>
+        <section class="home-story ebano-divisoria" id="sobre" aria-labelledby="titulo-sobre" tabindex="-1">
+          <div class="container home-story__layout">
+            <div class="home-story__copy">
+              <h2 id="titulo-sobre">Sobre a Ébano</h2>
+              <p>A Ébano começou há cerca de dez anos com o sonho de criar cosméticos naturais. Entre recomeços, uma ideia permaneceu: usar o cuidado com o corpo como uma oportunidade de desacelerar e entrar em contato consigo.</p>
+              <p>Com o tempo, essa ideia ganhou forma em rituais de autocuidado. O Kit Energia de Afrodite reúne óleo corporal, uma infusão botânica, quartzo rosa e velas. Preparar a infusão, acender as velas e aplicar o óleo com calma são gestos simples para reservar um tempo para si no meio da rotina.</p>
+              <p>A Ébano segue criando formas de viver a beleza em harmonia com a natureza e de abrir espaço para o descanso no dia a dia.</p>
+              <a class="text-link" href="rituais/afrodite.html">Conheça o Kit de Afrodite</a>
             </div>
+            <div class="home-story__image-space" aria-hidden="true"></div>
           </div>
         </section>
 
         <section class="newsletter surface-dark ebano-divisoria" id="novidades" aria-labelledby="titulo-novidades" tabindex="-1">
-          <div class="container newsletter-grid">
+          <div class="container newsletter-content">
             <div>
               <h2 id="titulo-novidades">Novidades da Ébano</h2>
-              <p>Receba notícias sobre novos produtos e rituais de autocuidado.</p>
+              <p>Acompanhe novos produtos e rituais de autocuidado no Instagram.</p>
             </div>
-            <div class="newsletter-fields">
-              <label for="email-novidades">E-mail</label>
-              <div class="newsletter-controls">
-                <input id="email-novidades" type="email" placeholder="nome@exemplo.com" aria-describedby="status-novidades" disabled>
-                <button class="button" type="button" disabled>Inscrever-se</button>
-              </div>
-              <p id="status-novidades">Cadastro indisponível nesta prévia.</p>
-            </div>
+            <a class="newsletter-instagram" href="https://www.instagram.com/ebanoessentials/">
+              <img src="identidade/instagram.webp" width="28" height="28" alt="">
+              <span>@ebanoessentials</span>
+            </a>
+            <img class="newsletter-preview" src="imagens/instagram-ebano.webp" width="1407" height="912"
+              alt="Publicações do Instagram da Ébano com produtos e bastidores dos rituais." loading="lazy" decoding="async">
           </div>
         </section>
       </div>
@@ -143,14 +162,14 @@
           <ul class="footer-nav">
             <li><a href="index.html#produtos">Produtos</a></li>
             <li><a href="rituais/afrodite.html">Kit de Afrodite</a></li>
-            <li><a href="sobre.html">Sobre a Ébano</a></li>
+            <li><a href="#sobre">Sobre a Ébano</a></li>
             <li><a href="index.html#novidades">Novidades</a></li>
             <li><a href="index.html#meus-pedidos">Meus pedidos</a></li>
           </ul>
         </nav>
         <div class="footer-social">
           <strong>Instagram</strong>
-          <p>Perfil oficial a confirmar.</p>
+          <p><a class="text-link" href="https://www.instagram.com/ebanoessentials/">@ebanoessentials</a></p>
         </div>
       </div>
     </footer>

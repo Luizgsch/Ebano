@@ -1,60 +1,142 @@
+.home-page {
+  --home-cafe: #302018;
+  --home-umbra: #694832;
+  --home-mel: #b88751;
+  --home-aveia: #eddec3;
+  --home-creme: #f4e9d5;
+  --home-tinta: #35241b;
+  --home-sepia: #75553d;
+  --home-barro: #9b482b;
+  --home-botao-texto: #fff6e7;
+  --home-rasgo-altura: 64px;
+  --home-rasgo: url('identidade/papel-fibroso-desktop.webp');
+  --linha: var(--home-mel);
+}
+
+.home-page .site-footer {
+  --texto-secundario: var(--home-aveia);
+  background: var(--home-cafe);
+  color: var(--home-creme);
+}
 .home-hero {
+  --foco: var(--home-tinta);
+  background:
+    linear-gradient(90deg, var(--home-creme), transparent 78%),
+    url('identidade/home-papel-aveia.webp') center bottom / cover no-repeat,
+    var(--home-creme);
+  color: var(--home-tinta);
+  padding-block: 1.5rem 2.75rem;
+}
+
+.home-hero__layout {
   display: grid;
-  grid-template-columns: 44fr 56fr;
-  min-height: clamp(28rem, 44vw, 40rem);
+  grid-template-columns: minmax(0, 40fr) minmax(0, 60fr);
+  grid-template-areas: 'copy photo' 'highlights photo';
+  grid-template-rows: auto auto;
+  align-items: center;
+  column-gap: clamp(0.75rem, 2vw, 2rem);
 }
 
-.home-hero__content {
-  align-self: center;
-  padding-block: var(--espaco-7);
-  padding-inline: max(var(--margem), (100vw - var(--largura-maxima)) / 2) var(--espaco-6);
-}
-
+.home-hero__content { grid-area: copy; align-self: end; }
 .home-hero h1 {
-  max-inline-size: 13ch;
-  font-size: clamp(3.25rem, 4.2vw, 5.25rem);
+  max-inline-size: 15ch;
+  font-size: clamp(3.75rem, 5vw, 4.625rem);
   line-height: 0.99;
-  text-wrap: wrap;
+  text-wrap: balance;
 }
-
 .home-hero__content p {
-  max-inline-size: 35ch;
-  margin-top: var(--espaco-5);
-  color: var(--texto-secundario);
-  font-size: clamp(1.0625rem, 1rem + 0.25vw, 1.25rem);
+  max-inline-size: 43ch;
+  margin-block-start: var(--espaco-4);
+  font-size: clamp(1.0625rem, 1.4vw, 1.1875rem);
 }
-
-.home-hero__content .button { margin-top: var(--espaco-6); }
+.home-hero__actions { margin-block-start: var(--espaco-4); }
+.home-hero__actions .button {
+  background: var(--home-barro);
+  color: var(--home-botao-texto);
+}
+.home-hero__actions .button:hover { background: #813b24; }
 
 .home-hero__photo {
-  position: relative;
+  grid-area: photo;
   margin: 0;
-  background: var(--madeira);
 }
-
 .home-hero__photo img {
-  position: absolute;
-  inset: 0;
   display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: 48% 52%;
+  height: auto;
 }
 
-.home-hero__photo figcaption {
-  position: absolute;
-  inset-inline-end: var(--espaco-3);
-  inset-block-end: var(--espaco-3);
-  padding: var(--espaco-1) var(--espaco-2);
-  background: var(--cafe);
-  color: var(--marfim);
-  font-size: 0.8125rem;
+.home-hero__highlights {
+  grid-area: highlights;
+  align-self: start;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem;
+  max-width: 23rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--home-sepia);
+  text-align: center;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+.home-hero__highlights svg {
+  display: block;
+  width: 2rem;
+  height: 2rem;
+  margin: 0 auto 0.25rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .catalogue {
-  padding-block: clamp(var(--espaco-7), 5vw, var(--espaco-9));
-  background: var(--papel);
+  position: relative;
+  isolation: isolate;
+  padding-block: clamp(2.5rem, 4.2vw, 4rem) clamp(3rem, 5vw, 6rem);
+  color: var(--home-tinta);
+  --foco: var(--home-tinta);
+}
+.catalogue-paper {
+  position: absolute;
+  z-index: -2;
+  inset: calc(1px - var(--home-rasgo-altura)) 0 0;
+  background: var(--home-aveia) url('identidade/home-papel-aveia.webp') center top / cover no-repeat;
+  mask:
+    var(--home-rasgo) center top / auto var(--home-rasgo-altura) repeat-x,
+    linear-gradient(#000 0 0) center bottom / 100% calc(100% - var(--home-rasgo-altura) + 1px) no-repeat;
+  pointer-events: none;
+}
+.catalogue-grid .product-card {
+  border-color: var(--home-mel);
+  background: var(--home-creme);
+  color: var(--home-tinta);
+  --texto-secundario: var(--home-umbra);
+}
+.catalogue-grid .catalogue-kit { border-color: var(--home-umbra); }
+
+@media (max-width: 56rem) {
+  .home-hero h1 { font-size: clamp(2.75rem, 7vw, 3.75rem); }
+}
+
+@media (max-width: 48rem) {
+  .home-page {
+    --margem: clamp(1.25rem, 5.5vw, 1.5rem);
+    --home-rasgo-altura: 48px;
+    --home-rasgo: url('identidade/papel-fibroso-movel.webp');
+  }
+  .home-hero { padding-block: 1.75rem 3rem; }
+  .home-hero__layout {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'copy' 'photo' 'highlights';
+    gap: 0.75rem;
+  }
+  .home-hero h1 { font-size: clamp(2.5rem, 11vw, 3rem); }
+  .home-hero__content p { margin-block-start: var(--espaco-3); }
+  .home-hero__highlights { max-width: none; margin-block-start: 0; }
 }
 
 .catalogue:focus { outline: none; }
@@ -95,44 +177,74 @@
 
 .catalogue-grid .product-card:hover .catalogue-card-action { text-decoration-thickness: 2px; }
 
-.home-story, .newsletter { padding-block: clamp(var(--espaco-7), 6vw, var(--espaco-8)); }
-.home-story-grid, .newsletter-grid {
+.home-story {
+  padding-block: clamp(3rem, 6vw, 5rem);
+  background: var(--home-creme);
+  color: var(--home-tinta);
+}
+.home-story__layout {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  align-items: start;
-  gap: var(--espaco-5) var(--espaco-7);
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  align-items: center;
+  gap: clamp(1.25rem, 5vw, 4rem);
+}
+.home-story__copy {
+  display: grid;
+  gap: var(--espaco-4);
+  font-size: clamp(1.125rem, 1.5vw, 1.3125rem);
+}
+.home-story__copy h2 { font-size: clamp(2.625rem, 4vw, 3.75rem); }
+.home-story__copy p { max-inline-size: 60ch; }
+.home-story__image-space {
+  aspect-ratio: 4 / 3;
+  border: 1px solid var(--home-mel);
+  border-radius: var(--raio);
+}
+.home-story__copy a {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  min-height: 2.75rem;
 }
 
-.home-story-grid p { font-size: 1.125rem; }
-.home-story .text-link { display: inline-flex; align-items: center; min-height: 2.75rem; margin-top: var(--espaco-2); }
+@media (max-width: 48rem) {
+  .home-story__layout { grid-template-columns: minmax(0, 1fr); }
+}
+
+.newsletter { padding-block: clamp(var(--espaco-7), 6vw, var(--espaco-8)); }
+.newsletter-content {
+  display: grid;
+  justify-items: center;
+  gap: var(--espaco-5);
+  text-align: center;
+}
+
 
 .newsletter { background: var(--madeira); }
 .newsletter:focus { outline: none; }
 .newsletter h2 + p { margin-top: var(--espaco-3); }
-.newsletter-fields {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  min-inline-size: 0;
-  gap: var(--espaco-2);
-}
-.newsletter-fields label { font-weight: 600; }
-.newsletter-fields p { color: var(--texto-secundario); }
-
-.newsletter-controls { display: flex; flex-wrap: wrap; gap: var(--espaco-3); }
-.newsletter-controls input {
-  flex: 1 1 min(100%, 12rem);
-  inline-size: 100%;
-  min-inline-size: 0;
-  min-height: 2.75rem;
-  padding: var(--espaco-2) var(--espaco-3);
-  border: 1px solid var(--linha);
+.newsletter-instagram {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espaco-3);
+  min-height: 3rem;
+  padding: var(--espaco-2) var(--espaco-4);
+  border: 1px solid var(--home-mel);
   border-radius: 0.375rem;
-  background: var(--marfim);
-  color: var(--cafe);
-  font: inherit;
-  opacity: 1;
+  color: var(--home-creme);
+  font-weight: 600;
+  text-decoration: none;
 }
-.newsletter-controls input::placeholder { color: var(--texto-em-papel); opacity: 1; }
+.newsletter-instagram:hover { text-decoration: underline; }
+.newsletter-instagram img { flex: none; }
+.newsletter-preview {
+  display: block;
+  width: min(100%, 52rem);
+  height: auto;
+  border: 1px solid var(--home-mel);
+  border-radius: var(--raio);
+}
+
 @media (max-width: 52rem) {
   .catalogue-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .catalogue-kit { grid-column: 1 / -1; }
@@ -144,20 +256,6 @@
   .catalogue-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-@media (max-width: 48rem) {
-  .home-hero { grid-template-columns: minmax(0, 1fr); }
-  .home-story-grid, .newsletter-grid { grid-template-columns: minmax(0, 1fr); }
-
-  .home-hero__content {
-    padding-block: var(--espaco-6);
-    padding-inline: var(--margem);
-  }
-
-  .home-hero__content p { margin-top: var(--espaco-4); }
-  .home-hero__content .button { margin-top: var(--espaco-5); }
-  .home-hero__photo { height: clamp(14.5rem, 64vw, 25rem); }
-  .home-hero__photo figcaption { inset-block: var(--espaco-3) auto; }
-}
 
 @media (max-width: 30rem) {
   .catalogue-grid .product-card__body { padding: var(--espaco-3); }
@@ -170,50 +268,10 @@
   .catalogue-grid img { aspect-ratio: 4 / 3; }
 }
 
-.home-hero {
-  --ramo-posicao: auto auto 0 0;
-  --ramo-opacidade: 0.24;
-}
-.home-hero {
-  background: var(--ebano-cafe) var(--aquarela-cafe) center / 100% 100% no-repeat;
-}
-.home-hero__content { position: relative; z-index: 1; }
-.home-hero__photo {
-  isolation: isolate;
-  background: transparent;
-}
-.home-hero__photo img {
-  mask: linear-gradient(90deg, transparent, #000 32%);
-}
-.home-hero__photo figcaption {
-  z-index: 1;
-  inset-block: auto var(--espaco-4);
-  background: var(--ebano-cafe);
-}
-.catalogue {
-  background: var(--ebano-creme) var(--aquarela-marfim) center / 100% 100% no-repeat;
-  color: var(--ebano-tinta);
-}
-.catalogue::before { --ramo-posicao: auto 0 0 auto; }
-.catalogue .container, .home-story-grid { position: relative; }
-.catalogue-grid .product-card { background: var(--ebano-creme); color: var(--ebano-tinta); }
-.catalogue-grid .catalogue-kit {
-  border-color: var(--ebano-castanho);
-}
-.home-story {
-  background: var(--ebano-creme);
-  color: var(--ebano-tinta);
-}
-.home-story::before { --ramo-posicao: 0 0 auto auto; }
 .newsletter {
   --texto-secundario: var(--ebano-creme);
   background: var(--ebano-castanho);
 }
 @media (min-width: 52.01rem) {
   .catalogue-grid { grid-template-columns: minmax(0, 1.68fr) repeat(3, minmax(0, 1fr)); }
-}
-@media (max-width: 48rem) {
-  .home-hero__photo img {
-    mask: linear-gradient(180deg, transparent, #000 38%);
-  }
 }

@@ -7,15 +7,23 @@ const defaultNavLink = navigation.querySelector('[aria-current]');
 const mobile = window.matchMedia('(max-width: 56rem)');
 const main = document.querySelector('main');
 
+function updateHeaderOffset() {
+  document.documentElement.style.setProperty('--altura-cabecalho', `${header.offsetHeight}px`);
+}
+
+const headerObserver = new ResizeObserver(updateHeaderOffset);
+headerObserver.observe(header);
+
 document.querySelector('.skip-link').addEventListener('click', (event) => {
   event.preventDefault();
-  main.focus();
+  main.focus({ preventScroll: true });
   main.scrollIntoView();
 });
 
 function setMenuOpen(isOpen) {
   menuButton.setAttribute('aria-expanded', String(isOpen));
   menuCaption.textContent = isOpen ? 'Fechar' : 'Menu';
+  updateHeaderOffset();
 }
 
 function updateMenuMode() {
@@ -35,7 +43,7 @@ function updateCurrentLink() {
   const current = samePageLinks.find((link) => link.hash === hash)
     ?? samePageLinks.find((link) => !link.hash)
     ?? defaultNavLink;
-  const currentState = current?.hash === '#produtos' ? 'location' : 'page';
+  const currentState = ['#produtos', '#sobre'].includes(current?.hash) ? 'location' : 'page';
 
   for (const link of navLinks) {
     if (link === current) link.setAttribute('aria-current', currentState);
@@ -62,7 +70,7 @@ header.addEventListener('click', (event) => {
   if (link && mobile.matches && menuButton.getAttribute('aria-expanded') === 'true') {
     setMenuOpen(false);
     if (link.pathname === window.location.pathname && link.hash) {
-      requestAnimationFrame(() => document.getElementById(link.hash.slice(1))?.focus());
+      requestAnimationFrame(() => document.getElementById(link.hash.slice(1))?.focus({ preventScroll: true }));
     }
   }
 });

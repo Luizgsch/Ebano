@@ -66,8 +66,9 @@
   --ramo-opacidade: 0.24;
 }
 .kit-opening .detail-opening-grid {
-  grid-template-columns: minmax(0, 50%) minmax(0, 1fr);
-  grid-template-areas: 'photo title' 'photo summary' 'photo purchase' 'photo .';
+  grid-template-columns: minmax(0, 42.5%) minmax(0, 1fr);
+  grid-template-rows: 1fr auto auto auto 1fr;
+  grid-template-areas: 'photo .' 'photo title' 'photo summary' 'photo purchase' 'photo .';
 }
 .kit-opening .detail-photo img { object-position: center 49%; }
 @media (max-width: 48rem) {
