@@ -1,0 +1,75 @@
+.orders-page {
+  display: flex;
+  flex-direction: column;
+  background: var(--ebano-creme);
+}
+.orders-content { padding-block: clamp(2.5rem, 6vw, 5rem); }
+.orders-return {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  margin-bottom: var(--espaco-3);
+}
+.orders-intro { margin-top: var(--espaco-3); }
+.orders-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--espaco-5);
+  margin-top: var(--espaco-6);
+}
+.orders-card {
+  display: grid;
+  grid-template-rows: auto 1fr auto auto;
+  justify-items: start;
+  gap: var(--espaco-4);
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid var(--linha);
+  border-radius: var(--raio);
+  background: var(--ebano-bege);
+}
+.orders-card h2 {
+  display: flex;
+  align-items: center;
+  gap: var(--espaco-3);
+  font-size: clamp(1.875rem, 3vw, 2.75rem);
+}
+.orders-card h2 img { flex: none; }
+.orders-card .button[hidden] { display: none; }
+.orders-note { color: var(--texto-em-papel); font-size: 1rem; }
+.orders-note a { color: inherit; }
+
+.orders-strip {
+  margin-top: auto;
+  padding-block: var(--espaco-4);
+  border-top: 1px solid var(--linha);
+  background: var(--ebano-bege);
+}
+.orders-shortcuts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  justify-items: center;
+  gap: var(--espaco-3) var(--espaco-5);
+  margin-block: 0;
+  padding: 0;
+  list-style: none;
+}
+.orders-shortcuts li > :is(div, a) {
+  display: flex;
+  align-items: center;
+  gap: var(--espaco-3);
+  min-height: 3rem;
+  color: inherit;
+  text-decoration: none;
+}
+.orders-shortcuts a:hover strong { text-decoration: underline; }
+.orders-shortcuts img { flex: none; }
+.orders-shortcuts small { display: block; color: var(--texto-em-papel); }
+
+@media (max-width: 42rem) {
+  .orders-grid { grid-template-columns: minmax(0, 1fr); }
+  .orders-shortcuts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    text-align: center;
+  }
+  .orders-shortcuts li > :is(div, a) { flex-direction: column; gap: var(--espaco-1); }
+}

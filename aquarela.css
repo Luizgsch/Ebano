@@ -11,7 +11,7 @@
   --aquarela-base: var(--ebano-cafe);
 }
 .about-story, .kit-ingredients, .kit-complements,
-.product-suggestions-detail, .nav-preview, .intro, .sample-paper {
+.product-suggestions-detail, .intro, .sample-paper {
   --aquarela: var(--aquarela-marfim);
   --aquarela-base: var(--ebano-creme);
 }
@@ -26,7 +26,7 @@
 
 .site-footer, .detail-opening, .about-opening, .cart-opening, .type-panel,
 .about-story, .kit-ingredients, .kit-complements, .product-suggestions-detail,
-.nav-preview, .intro, .sample-paper, .cart-paper, .product-gallery-paper, .sample-palette,
+.intro, .sample-paper, .cart-paper, .product-gallery-paper, .sample-palette,
 .newsletter, .kit-ritual {
   background-color: var(--aquarela-base);
   background-image: linear-gradient(transparent 58%, var(--aquarela-base)), var(--aquarela);

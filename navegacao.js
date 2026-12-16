@@ -7,6 +7,10 @@ const defaultNavLink = navigation.querySelector('[aria-current]');
 const mobile = window.matchMedia('(max-width: 56rem)');
 const main = document.querySelector('main');
 
+if (document.querySelector('.home') && window.location.hash === '#meus-pedidos') {
+  window.location.replace('meus-pedidos.html');
+}
+
 function updateHeaderOffset() {
   document.documentElement.style.setProperty('--altura-cabecalho', `${header.offsetHeight}px`);
 }

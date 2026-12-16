@@ -184,7 +184,7 @@
 }
 .home-story__layout {
   display: grid;
-  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: center;
   gap: clamp(1.25rem, 5vw, 4rem);
 }
@@ -195,8 +195,10 @@
 }
 .home-story__copy h2 { font-size: clamp(2.625rem, 4vw, 3.75rem); }
 .home-story__copy p { max-inline-size: 60ch; }
-.home-story__image-space {
-  aspect-ratio: 4 / 3;
+.home-story__image {
+  display: block;
+  width: 100%;
+  height: auto;
   border: 1px solid var(--home-mel);
   border-radius: var(--raio);
 }

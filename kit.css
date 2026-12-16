@@ -53,7 +53,7 @@
 }
 
 .kit-summary { grid-area: summary; color: var(--texto-secundario); }
-.kit-jump { display: flex; flex-wrap: wrap; gap: 0 var(--espaco-4); }
+.kit-jump { display: flex; flex-wrap: wrap; gap: var(--espaco-2); }
 .kit-jump a {
   display: inline-flex;
   align-items: center;

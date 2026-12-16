@@ -9,6 +9,7 @@
   const status = document.querySelector('[data-cart-status]');
   const checkout = document.querySelector('[data-checkout]');
   const feedback = document.querySelector('[data-checkout-feedback]');
+  const checkoutLink = document.querySelector('[data-checkout-link]');
   const currency = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' });
   let cart = {};
   let submitting = false;
@@ -92,8 +93,23 @@
     return response.json();
   }
 
+  function clearCheckoutLink() {
+    if (!checkoutLink || checkoutLink.hidden) return;
+    checkoutLink.hidden = true;
+    checkoutLink.removeAttribute('href');
+    feedback.textContent = '';
+  }
+
   checkout?.addEventListener('click', async () => {
     if (submitting || !Object.keys(cart).length) return;
+    clearCheckoutLink();
+    // Open during the click so popup blockers can recognize the user gesture.
+    const checkoutTab = window.open('about:blank', '_blank');
+    if (checkoutTab) {
+      checkoutTab.opener = null;
+      checkoutTab.document.title = 'Checkout · Ébano Essentials';
+      checkoutTab.document.body.textContent = 'Preparando o checkout da Nuvemshop…';
+    }
     const requested = Object.entries(cart).map(([id, quantity]) => ({
       product_id: itens[id].idProduto,
       variant_id: itens[id].idVariante,
@@ -120,8 +136,16 @@
       if (url.origin !== 'https://' + hostCheckout || !url.pathname.startsWith('/checkout/')) {
         throw new Error('A Nuvemshop não retornou um endereço de checkout válido.');
       }
-      window.location.assign(url.href);
+      if (checkoutTab && !checkoutTab.closed) {
+        checkoutTab.location.replace(url.href);
+        feedback.textContent = 'Checkout aberto em outra aba.';
+      } else {
+        checkoutLink.href = url.href;
+        checkoutLink.hidden = false;
+        feedback.textContent = 'Use o link abaixo para abrir o checkout em outra aba.';
+      }
     } catch (error) {
+      checkoutTab?.close();
       feedback.textContent = error instanceof TypeError || error.name === 'TimeoutError'
         ? 'Falha de conexão com a Nuvemshop. Seu carrinho foi mantido. Tente novamente.'
         : error.message;
@@ -133,6 +157,7 @@
 
   function change(id, quantity, message) {
     if (!Number.isSafeInteger(quantity)) return;
+    clearCheckoutLink();
     if (quantity > 0) cart[id] = quantity;
     else delete cart[id];
     try {
@@ -164,6 +189,7 @@
   });
 
   function refresh() {
+    clearCheckoutLink();
     load();
     render();
   }

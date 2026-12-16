@@ -1,6 +1,7 @@
 const carrinhoConfig = {
   "idLoja": 1026148,
   "hostCheckout": "ebanoessentials.lojavirtualnuvem.com.br",
+  "caminhoConta": "/account/",
   "itens": {
     "kit-afrodite": {
       "nome": "Kit Energia de Afrodite",

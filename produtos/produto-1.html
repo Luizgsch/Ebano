@@ -5,15 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Chama de Presença · Ébano Essentials</title>
     <link rel="icon" type="image/svg+xml" href="../identidade/ebano-fruto-laranja.svg">
-    <link rel="stylesheet" href="../base.css?v=12">
-    <link rel="stylesheet" href="../navegacao.css?v=12">
+    <link rel="stylesheet" href="../base.css?v=15">
+    <link rel="stylesheet" href="../vendor/lenis/lenis.css">
+    <link rel="stylesheet" href="../navegacao.css?v=15">
     <link rel="stylesheet" href="../detalhe.css?v=9">
     <link rel="stylesheet" href="../produto.css?v=9">
-    <link rel="stylesheet" href="../rodape.css?v=9">
-    <link rel="stylesheet" href="../aquarela.css?v=10">
+    <link rel="stylesheet" href="../rodape.css?v=12">
+    <link rel="stylesheet" href="../aquarela.css?v=11">
     <script src="../navegacao.js?v=3" defer></script>
     <script src="../carrinho-config.js" defer></script>
     <script src="../carrinho.js" defer></script>
+    <script type="module" src="../rolagem.js"></script>
   </head>
   <body>
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -33,7 +35,7 @@
             <li><a href="../index.html#produtos" aria-current="location">Produtos</a></li>
             <li><a href="../rituais/afrodite.html">Kit de Afrodite</a></li>
             <li><a href="../index.html#sobre">Sobre a Ébano</a></li>
-            <li><a href="../index.html#meus-pedidos">Meus pedidos</a></li>
+            <li><a href="../meus-pedidos.html">Meus pedidos</a></li>
           </ul>
         </nav>
       </div>
@@ -105,23 +107,64 @@
     </main>
     <footer class="site-footer surface-dark">
       <div class="container footer-layout">
-        <a class="brand" href="../index.html" aria-label="Ébano Essentials — página inicial">
-          <img src="../identidade/ebano-horizontal-branca.svg" width="8419" height="1913" alt="">
-        </a>
-        <nav aria-label="Links do rodapé">
+        <div class="footer-brand">
+          <a class="brand" href="../index.html" aria-label="Ébano Essentials — página inicial">
+            <img src="../identidade/ebano-logo-rodape.webp" width="600" height="137" alt="">
+          </a>
+          <p>Cosméticos naturais e rituais para desacelerar e cuidar de si.</p>
+          <ul class="footer-social-links" aria-label="Redes sociais">
+            <li><a class="text-link" href="https://www.instagram.com/ebanoessentials/" aria-label="Instagram da Ébano"><img src="../identidade/instagram.webp" width="23" height="23" alt=""></a></li>
+            <li><a class="text-link" href="https://www.facebook.com/ebanoessentials" aria-label="Facebook da Ébano"><img src="../identidade/rodape-facebook.webp" width="23" height="23" alt=""></a></li>
+          </ul>
+        </div>
+
+        <nav aria-label="Institucional">
+          <h2>Institucional</h2>
           <ul class="footer-nav">
-            <li><a href="../index.html#produtos">Produtos</a></li>
-            <li><a href="../rituais/afrodite.html">Kit de Afrodite</a></li>
             <li><a href="../index.html#sobre">Sobre a Ébano</a></li>
-            <li><a href="../index.html#novidades">Novidades</a></li>
-            <li><a href="../index.html#meus-pedidos">Meus pedidos</a></li>
+            <li><a href="../informacoes.html#como-comprar">Como comprar</a></li>
+            <li><a href="../informacoes.html#pagamento">Pagamento</a></li>
+            <li><a href="../privacidade.html">Política de privacidade</a></li>
+            <li><a href="../informacoes.html#trocas">Trocas e devoluções</a></li>
+            <li><a href="../informacoes.html#cupons">Cupons de desconto</a></li>
+            <li><a href="../informacoes.html#contato">Fale conosco</a></li>
+            <li><a href="../meus-pedidos.html">Meus pedidos</a></li>
           </ul>
         </nav>
-        <div class="footer-social">
-          <strong>Instagram</strong>
-          <p>Perfil oficial a confirmar.</p>
+
+        <section aria-label="Atendimento">
+          <h2>Atendimento</h2>
+          <p><a class="text-link footer-icon-link" href="mailto:ebanoessentials@gmail.com"><img src="../identidade/rodape-email.webp" width="22" height="22" alt="">ebanoessentials@gmail.com</a></p>
+          <dl class="footer-pending">
+            <div><dt>Telefone</dt><dd>Em breve</dd></div>
+            <div><dt>WhatsApp</dt><dd>Em breve</dd></div>
+            <div><dt>Horário de atendimento</dt><dd>Em breve</dd></div>
+          </dl>
+        </section>
+
+        <section aria-label="Pagamento e segurança">
+          <h2>Formas de pagamento</h2>
+          <div class="footer-payment">
+            <img src="../identidade/pedido-pagamento.webp" width="30" height="30" alt="">
+            <p>Bandeiras e meios aceitos<br><span>Em breve</span></p>
+          </div>
+          <h2>Segurança</h2>
+          <p><a class="text-link footer-icon-link" href="https://atendimento.nuvemshop.com.br/pt_BR/12323-certificado-de-seguranca-ssl/o-que-e-certificado-de-seguranca-ssl-e-como-ativar" target="_blank" rel="noopener"><img src="../identidade/rodape-seguranca.webp" width="22" height="22" alt="">Checkout Nuvemshop via HTTPS</a></p>
+          <p class="footer-secondary">Selos adicionais: em breve.</p>
+          <div class="footer-accessibility"><h2><img src="../identidade/rodape-acessibilidade.webp" width="25" height="25" alt=""> Acessibilidade</h2></div>
+        </section>
+      </div>
+
+      <div class="footer-legal">
+        <div class="container footer-legal__layout">
+          <p><strong>Ébano Essentials</strong><br>CNPJ: em breve.</p>
+          <div class="footer-legal__links">
+            <a class="text-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=luiz%40devnorm.com.br&amp;su=Acessibilidade" target="_blank" rel="noopener">Relatar um problema</a>
+            <a class="text-link" href="https://devnorm.com.br/">Desenvolvido por dev_norm</a>
+          </div>
         </div>
       </div>
+
     </footer>
   </body>
 </html>
