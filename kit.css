@@ -1,4 +1,4 @@
-.kit-details, .kit-media, .kit-tail { padding-block: clamp(var(--espaco-7), 5vw, var(--espaco-9)); }
+.kit-details, .kit-tail { padding-block: clamp(var(--espaco-7), 5vw, var(--espaco-9)); }
 .kit-details { background: var(--papel); }
 
 .kit-details-grid, .kit-relatos {
@@ -22,34 +22,13 @@
 .kit-guidance section + section { padding-top: var(--espaco-5); border-top: 1px solid var(--linha); }
 .kit-guidance h2 { font-size: clamp(1.875rem, 2.5vw, 2.75rem); }
 
-.kit-media-grid {
-  display: grid;
-  gap: var(--espaco-5);
-  margin-top: var(--espaco-5);
-}
-
-.kit-media-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-
-.kit-media img {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  object-position: center 35%;
-  border-radius: var(--raio);
-  background: var(--madeira);
-}
-.kit-media h3 { margin-top: var(--espaco-4); }
-.kit-media h3 + p { margin-top: var(--espaco-2); }
-
 .kit-relatos dl { margin: 0; }
 .kit-relatos dl div { padding-block: var(--espaco-3); border-top: 1px solid var(--linha); }
 .kit-relatos dt { font-weight: 600; }
 .kit-relatos dd { margin: var(--espaco-1) 0 0; color: var(--texto-secundario); }
 
 @media (max-width: 48rem) {
-  .kit-details-grid, .kit-relatos, .kit-media-grid { grid-template-columns: minmax(0, 1fr); }
+  .kit-details-grid, .kit-relatos { grid-template-columns: minmax(0, 1fr); }
 }
 
 .kit-summary { grid-area: summary; color: var(--texto-secundario); }
@@ -73,14 +52,21 @@
 .kit-ingredients .container { position: relative; }
 .kit-ingredients h2 + p, .kit-contents p { margin: var(--espaco-2) auto 0; }
 .kit-botanicals {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: var(--espaco-5);
+  --element-columns: 5;
+  --element-gap: clamp(.75rem, 2vw, 1.5rem);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--element-gap);
   max-width: 60rem;
   margin: var(--espaco-6) auto;
   padding: 0;
   list-style: none;
   font-weight: 600;
+}
+.kit-botanicals li {
+  flex: 0 1 calc((100% - (var(--element-columns) - 1) * var(--element-gap)) / var(--element-columns));
+  min-inline-size: 0;
 }
 .kit-botanicals img {
   display: block;
@@ -129,6 +115,5 @@
 @media (max-width: 48rem) {
   .kit-steps { grid-template-columns: minmax(0, 1fr); }
 }
-@media (max-width: 32rem) {
-  .kit-botanicals { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
+@media (max-width: 56rem) { .kit-botanicals { --element-columns: 3; } }
+@media (max-width: 32rem) { .kit-botanicals { --element-columns: 2; } }

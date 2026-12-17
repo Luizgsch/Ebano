@@ -52,15 +52,22 @@
 }
 .footer-pending dt { font-weight: 600; }
 .footer-pending dd { margin: 0; }
-.footer-pending dd, .footer-secondary, .footer-payment span {
+.footer-pending dd, .footer-secondary {
   color: var(--texto-secundario);
   font-size: .9375rem;
+}
+.footer-pending a { padding-inline: 0; }
+.footer-payments {
+  display: grid;
+  gap: var(--espaco-2);
+  margin: 0 0 var(--espaco-5);
+  padding: 0;
+  list-style: none;
 }
 .footer-payment {
   display: flex;
   align-items: center;
   gap: var(--espaco-2);
-  margin-block-end: var(--espaco-5);
 }
 .footer-payment img {
   width: 2.5rem;
@@ -109,6 +116,21 @@
 }
 .policy-content section > .text-link { margin-block-start: var(--espaco-2); }
 .policy-content .policy-links { padding-inline-start: 0; list-style: none; }
+.policy-payment-methods {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--espaco-2) var(--espaco-5);
+  margin: 0 0 var(--espaco-3);
+  padding: 0;
+  list-style: none;
+}
+.policy-payment-methods li {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espaco-2);
+  font-weight: 600;
+}
 
 @media (max-width: 64rem) {
   .footer-layout { grid-template-columns: repeat(2, minmax(0, 1fr)); }
